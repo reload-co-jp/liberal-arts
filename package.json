@@ -1,14 +1,16 @@
 {
-  "name": "page",
+  "name": "liberal-arts",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "秋葉原教養大学",
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "lint": "eslint",
+    "validate": "tsx scripts/validate-content.ts",
+    "schema": "tsx scripts/generate-schemas.ts",
+    "prebuild": "pnpm validate",
     "build": "next build",
     "start": "next start",
+    "lint": "eslint",
     "format": "prettier --write .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
@@ -19,9 +21,12 @@
   "license": "ISC",
   "packageManager": "pnpm@12.21.0",
   "dependencies": {
+    "@mdx-js/mdx": "^3.1.1",
     "next": "^16.5.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "remark-gfm": "^4.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
@@ -39,6 +44,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "jsdom": "^31.0.1",
     "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
     "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2"
   }

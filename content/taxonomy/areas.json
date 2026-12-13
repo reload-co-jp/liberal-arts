@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/areas.schema.json",
+  "items": [
+    { "id": "humanities", "name": "人文科学", "order": 1 },
+    { "id": "social", "name": "社会科学", "order": 2 },
+    { "id": "natural", "name": "自然科学", "order": 3 },
+    { "id": "mathematical", "name": "数理科学", "order": 4 },
+    { "id": "information", "name": "情報科学", "order": 5 }
+  ]
+}

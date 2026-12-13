@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0005",
+  "slug": "history",
+  "title": "歴史学",
+  "description": "史料にもとづいて過去の出来事とその因果関係・背景を再構成し、解釈する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "humanities",
+  "order": 5,
+  "overview": "歴史学は、文書・遺物・統計などの史料を批判的に検討し、過去の出来事がなぜ・どのように起きたのかを説明する。史料の信頼性の評価（史料批判）と、複数の解釈の比較を重視する。",
+  "related": []
+}

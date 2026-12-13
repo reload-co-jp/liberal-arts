@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/abilities.schema.json",
+  "items": [
+    {
+      "id": "analogy",
+      "name": "類推力",
+      "short": "類推",
+      "description": "既知の知識から未知の事象を推測する力"
+    },
+    {
+      "id": "abstraction",
+      "name": "抽象化能力",
+      "short": "抽象化",
+      "description": "個別の事象から共通する構造や本質を見いだす力"
+    },
+    {
+      "id": "context",
+      "name": "背景認識力",
+      "short": "背景認識",
+      "description": "事象の成立過程や歴史・社会的背景を理解する力"
+    },
+    {
+      "id": "modeling",
+      "name": "モデル化能力",
+      "short": "モデル化",
+      "description": "前提・変数・制約を整理して事象を説明する力"
+    },
+    {
+      "id": "explanation",
+      "name": "説明・比喩能力",
+      "short": "説明・比喩",
+      "description": "複雑な概念を適切な例や比喩で説明する力"
+    },
+    {
+      "id": "critical",
+      "name": "批判的思考力",
+      "short": "批判的思考",
+      "description": "論理の飛躍、矛盾、根拠不足を見つける力"
+    }
+  ]
+}

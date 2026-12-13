@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0002",
+  "slug": "mathematics",
+  "title": "数学",
+  "description": "数・量・構造・空間・変化などを、定義と証明によって厳密に扱う学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "mathematical",
+  "order": 2,
+  "overview": "数学は、定義と公理から出発し、証明によって命題の正しさを確定させる。自然科学・社会科学・情報科学のあらゆる分野で、現象をモデル化し分析するための言語として使われている。",
+  "related": []
+}

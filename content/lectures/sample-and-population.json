@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0002",
+  "slug": "sample-and-population",
+  "title": "標本から全体を推し量る：統計的推測の考え方",
+  "description": "一部の観測から全体を推測する統計的推測の基本を、母集団・標本・無作為抽出・標本の偏りの概念と世論調査の事例で学ぶ。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0003"],
+  "level": 2,
+  "abilities": ["modeling", "critical", "analogy"],
+  "objectives": [
+    "世論調査や実験結果など、一部のデータから全体を語る主張を適切に評価できるようになるため。"
+  ],
+  "outcomes": [
+    "母集団と標本の関係を説明できる。",
+    "偶然による誤差と偏りの違いを説明できる。",
+    "調査の設計から、結果に生じうる偏りを指摘できる。"
+  ],
+  "prerequisites": ["lec_0001"],
+  "terms": [],
+  "exercises": ["exr_0003", "exr_0005"],
+  "resources": ["res_0006", "res_0007"],
+  "related": []
+}

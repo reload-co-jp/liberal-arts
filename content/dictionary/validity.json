@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0003",
+  "slug": "validity",
+  "title": "妥当性",
+  "description": "論理学における妥当性とは、前提が真なら結論も必ず真になるという推論の形式的性質。健全性との違いを解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "だとうせい",
+  "english": "validity",
+  "disciplines": ["dsc_0001"],
+  "level": 2,
+  "definition": "前提がすべて真で結論が偽となる場合がありえない、という演繹的推論の性質。前提や結論が実際に真かどうかとは別の問題である。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0005"],
+  "related": []
+}

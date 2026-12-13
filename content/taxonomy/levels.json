@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/levels.schema.json",
+  "items": [
+    { "id": 1, "name": "入門", "description": "基本用語や考え方を理解する" },
+    {
+      "id": 2,
+      "name": "基礎",
+      "description": "主要な概念や仕組みを説明できる"
+    },
+    {
+      "id": 3,
+      "name": "応用",
+      "description": "知識を具体的な事例に適用できる"
+    },
+    {
+      "id": 4,
+      "name": "横断",
+      "description": "複数分野の知識を関連づけられる"
+    },
+    {
+      "id": 5,
+      "name": "発展",
+      "description": "未知の問題に対して仮説や独自の考察を構築できる"
+    }
+  ]
+}

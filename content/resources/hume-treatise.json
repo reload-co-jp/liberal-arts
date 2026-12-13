@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0002",
+  "slug": "hume-treatise",
+  "status": "published",
+  "kind": "book",
+  "source": "primary",
+  "title": "A Treatise of Human Nature",
+  "authors": ["David Hume"],
+  "year": 1739,
+  "note": "第1巻（1739年）第3部で因果推論と習慣が論じられる。"
+}

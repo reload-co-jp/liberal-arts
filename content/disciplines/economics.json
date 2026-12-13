@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0006",
+  "slug": "economics",
+  "title": "経済学",
+  "description": "限られた資源のもとで、人々や組織がどのように選択し、その結果として社会全体で何が起きるかを研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "social",
+  "order": 6,
+  "overview": "経済学は、個人や企業の意思決定を扱うミクロ経済学と、国全体の生産・物価・雇用などを扱うマクロ経済学を柱とする。前提・変数・制約を明示した理論モデルと、データにもとづく実証分析を組み合わせて現象を説明する。",
+  "related": [
+    {
+      "id": "dsc_0003",
+      "kind": "see-also",
+      "note": "実証分析では統計学の手法を用いる"
+    }
+  ]
+}

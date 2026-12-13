@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0003",
+  "slug": "statistics",
+  "title": "統計学",
+  "description": "データから集団の性質を記述し、限られた観測から全体について推測する方法を研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "mathematical",
+  "order": 3,
+  "overview": "統計学は、データを要約して集団の特徴を記述する記述統計と、一部の観測（標本）から全体（母集団）について推測する推測統計とに大別される。確率論を数学的な基盤とし、医学・経済学・社会調査など多くの分野で用いられる。",
+  "related": [
+    {
+      "id": "dsc_0002",
+      "kind": "background",
+      "note": "確率論を数学的基盤とする"
+    }
+  ]
+}

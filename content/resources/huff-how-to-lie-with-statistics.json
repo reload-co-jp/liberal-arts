@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0006",
+  "slug": "huff-how-to-lie-with-statistics",
+  "status": "published",
+  "kind": "book",
+  "source": "secondary",
+  "title": "How to Lie with Statistics",
+  "authors": ["Darrell Huff"],
+  "year": 1954,
+  "publisher": "W. W. Norton",
+  "translations": [
+    {
+      "title": "統計でウソをつく法",
+      "translators": ["高木秀玄"],
+      "publisher": "講談社（ブルーバックス）",
+      "year": 1968
+    }
+  ],
+  "note": "偏った標本など、統計の誤用を具体例で示す一般向けの古典。"
+}

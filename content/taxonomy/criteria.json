@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/criteria.schema.json",
+  "items": [
+    {
+      "id": "accuracy",
+      "name": "正確性",
+      "description": "事実・概念・用語を誤りなく扱っている"
+    },
+    {
+      "id": "logic",
+      "name": "論理性",
+      "description": "主張と根拠のつながりに飛躍や矛盾がない"
+    },
+    {
+      "id": "appropriateness",
+      "name": "適切性",
+      "description": "問いに対して適切な観点・例・方法を選んでいる"
+    },
+    {
+      "id": "coverage",
+      "name": "網羅性",
+      "description": "検討すべき要素や立場を漏れなく扱っている"
+    },
+    {
+      "id": "originality",
+      "name": "独創性",
+      "description": "既存の説明をなぞるだけでなく独自の視点や例を示している"
+    },
+    {
+      "id": "limitation",
+      "name": "限界認識",
+      "description": "自分の主張やモデルが成り立たない条件・不確かさを自覚している"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0007",
+  "slug": "squire-1988-literary-digest",
+  "status": "published",
+  "kind": "article",
+  "source": "secondary",
+  "title": "Why the 1936 Literary Digest Poll Failed",
+  "authors": ["Peverill Squire"],
+  "year": 1988,
+  "journal": "Public Opinion Quarterly, 52(1), 125–133",
+  "doi": "10.1086/269085",
+  "note": "1936年の『リテラリー・ダイジェスト』誌の予測失敗について、標本抽出枠の偏りと無回答の偏りの双方を検討した論文。"
+}

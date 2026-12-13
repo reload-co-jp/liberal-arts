@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0008",
+  "slug": "falsifiability",
+  "title": "反証可能性",
+  "description": "反証可能性とは、観察によって誤りと示されうる性質。ポパーが科学と非科学を区別する基準として提案した概念を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "はんしょうかのうせい",
+  "english": "falsifiability",
+  "disciplines": ["dsc_0007"],
+  "level": 3,
+  "definition": "ある主張について、それと両立しない観察結果を考えることができ、したがって観察によって誤りと示されうるという性質。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0004"],
+  "related": []
+}

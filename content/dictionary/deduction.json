@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0001",
+  "slug": "deduction",
+  "title": "演繹",
+  "description": "演繹とは、前提が真であれば結論も必ず真になるような推論。定義・具体例・帰納との違いを解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "えんえき",
+  "english": "deduction",
+  "disciplines": ["dsc_0001"],
+  "level": 1,
+  "definition": "前提がすべて真であれば、結論も必ず真になることを目指す推論。そのような保証が実際に成り立っている演繹を「妥当な」演繹という。",
+  "similar": [],
+  "opposite": ["dic_0002"],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0005"],
+  "related": [
+    {
+      "id": "dic_0003",
+      "kind": "see-also"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0001",
+  "slug": "hume-enquiry",
+  "status": "published",
+  "kind": "book",
+  "source": "primary",
+  "title": "An Enquiry Concerning Human Understanding",
+  "authors": ["David Hume"],
+  "year": 1748,
+  "translations": [
+    {
+      "title": "人間知性研究",
+      "translators": ["斎藤繁雄", "一ノ瀬正樹"],
+      "publisher": "法政大学出版局",
+      "year": 2004
+    }
+  ],
+  "note": "初版の題名は Philosophical Essays Concerning Human Understanding。帰納の問題は第4節・第5節で論じられる。"
+}

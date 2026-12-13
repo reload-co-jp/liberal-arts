@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0004",
+  "slug": "popper-logic-of-scientific-discovery",
+  "status": "published",
+  "kind": "book",
+  "source": "primary",
+  "title": "The Logic of Scientific Discovery",
+  "authors": ["Karl Popper"],
+  "year": 1959,
+  "publisher": "Hutchinson",
+  "translations": [
+    {
+      "title": "科学的発見の論理",
+      "translators": ["大内義一", "森博"],
+      "publisher": "恒星社厚生閣",
+      "year": 1971
+    }
+  ],
+  "note": "ドイツ語原著 Logik der Forschung は1934年刊。"
+}

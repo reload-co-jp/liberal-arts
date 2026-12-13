@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/topics.schema.json",
+  "id": "top_0001",
+  "slug": "from-experience-to-laws",
+  "title": "経験から法則へ：帰納をめぐる分野横断",
+  "description": "有限の観察から一般法則や未来を語ることは、論理学・統計学・哲学・科学でそれぞれどのように扱われてきたか。帰納を軸に分野をつなぐ。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0001", "dsc_0003", "dsc_0004", "dsc_0007", "dsc_0006"],
+  "level": 4,
+  "abilities": ["abstraction", "analogy", "context", "critical"],
+  "questions": [
+    "有限の観察から、無限の事例についての法則を語ることはどのように正当化されるのか。",
+    "「データが多い」ことは、結論の確かさをどこまで保証するのか。",
+    "予測が外れたとき、私たちは何を疑うべきか。"
+  ],
+  "lectures": ["lec_0001", "lec_0002", "lec_0003"],
+  "terms": ["dic_0002", "dic_0006", "dic_0007", "dic_0008"],
+  "exercises": ["exr_0004", "exr_0005"],
+  "resources": ["res_0001", "res_0004", "res_0007"],
+  "related": [
+    {
+      "id": "crs_0001",
+      "kind": "see-also"
+    }
+  ]
+}

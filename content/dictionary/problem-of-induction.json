@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0006",
+  "slug": "problem-of-induction",
+  "title": "帰納の問題",
+  "description": "帰納の問題とは、帰納的推論の正しさを循環なしに正当化できるかという哲学上の問題。ヒュームの議論と主な応答を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "きのうのもんだい",
+  "english": "problem of induction",
+  "disciplines": ["dsc_0004", "dsc_0007"],
+  "level": 3,
+  "definition": "観察された事例から未観察の事例を推論すること（帰納）が、なぜ合理的といえるのかを、循環に陥らずに正当化できるかという問題。ヒュームによって定式化された。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0001", "res_0002", "res_0003"],
+  "related": [
+    {
+      "id": "dic_0008",
+      "kind": "contrast",
+      "note": "ポパーは帰納に頼らない科学の方法として反証を重視した"
+    }
+  ]
+}
