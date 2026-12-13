@@ -8,15 +8,16 @@ import { MdxStyle, mdxComponents, mdxScopeClass } from "./components"
 const prose = css(
   "prose",
   `
-  & { max-width: var(--width-prose); font-size: 1.02rem; line-height: 1.95; letter-spacing: 0.01em; }
+  & { max-width: var(--width-prose); font-size: 1.02rem; line-height: 2; letter-spacing: 0.04em; }
   & > * + * { margin-top: 1.1em; }
-  & h2 { font-size: 1.35rem; margin-top: 2.5em; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border); scroll-margin-top: 1rem; }
-  & h3 { font-size: 1.1rem; margin-top: 2em; scroll-margin-top: 1rem; }
+  & h2 { font-family: var(--font-serif); font-weight: 600; font-size: 1.4rem; letter-spacing: 0.06em; margin-top: 2.8em; padding-bottom: 0.5em; position: relative; scroll-margin-top: 7rem; }
+  & h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 2.5rem; height: 3px; background: var(--gradient-line); }
+  & h3 { font-family: var(--font-serif); font-weight: 600; font-size: 1.15rem; letter-spacing: 0.05em; margin-top: 2em; padding-left: 0.75rem; border-left: 3px solid var(--color-accent); scroll-margin-top: 7rem; }
   & h2 + *, & h3 + * { margin-top: 0.8em; }
   & ul, & ol { padding-left: 1.5em; }
   & li + li { margin-top: 0.35em; }
   & li > p { margin: 0; }
-  & strong { font-weight: 700; background: linear-gradient(transparent 65%, #f6e7b0 65%); }
+  & strong { font-weight: 700; background: linear-gradient(transparent 65%, #fadbea 65%); }
   & blockquote { border-left: 3px solid var(--color-border); padding-left: 1em; color: var(--color-muted); }
   & code { font-family: var(--font-mono); font-size: 0.9em; background: var(--color-accent-soft); padding: 0.1em 0.3em; border-radius: 3px; }
   & pre { overflow-x: auto; background: var(--color-surface); border: 1px solid var(--color-border); padding: 1em; border-radius: var(--radius); }

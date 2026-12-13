@@ -11,35 +11,40 @@ export const NAV_ITEMS = [
   { href: "/lectures/", label: "講義" },
   { href: "/dictionary/", label: "辞典" },
   { href: "/exercises/", label: "演習" },
-  { href: "/progress/", label: "学習記録" },
-  { href: "/search/", label: "検索" },
 ] as const
 
 const header = css(
   "site-header",
   `
-  & { background: var(--color-surface); border-bottom: 1px solid var(--color-border); }
-  & .la-site-header-inner {
-    max-width: var(--width-page); margin: 0 auto; padding: 0.75rem 1rem 0;
-    display: flex; flex-direction: column; gap: 0.25rem;
-  }
-  & .la-site-header-brand {
-    font-weight: 700; font-size: 1.05rem; color: var(--color-ink); text-decoration: none;
-    letter-spacing: 0.04em;
-  }
-  & nav ul {
-    list-style: none; padding: 0; display: flex; gap: 0.25rem;
-    overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
-  }
+  & { position: sticky; top: 0; z-index: 20; background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: saturate(1.4) blur(8px); -webkit-backdrop-filter: saturate(1.4) blur(8px);
+      box-shadow: 0 1px 0 var(--color-border); }
+  & .la-site-header-top { max-width: var(--width-page); margin: 0 auto; padding: 0.6rem 1rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  & .la-site-header-brand { display: grid; line-height: 1.2; text-decoration: none; color: var(--color-accent); }
+  & .la-site-header-brand strong { font-family: var(--font-serif); font-weight: 600; font-size: 1.15rem; letter-spacing: 0.1em; }
+  & .la-site-header-brand small { font-family: var(--font-en); font-weight: 700; font-size: 0.55rem; letter-spacing: 0.18em; color: var(--color-muted); }
+  & .la-site-header-utils { display: flex; align-items: center; gap: 0.5rem; }
+  & .la-site-header-utils a { font-size: 0.8rem; font-weight: 700; text-decoration: none; color: var(--color-accent); padding: 0.35rem 0.5rem; }
+  & .la-site-header-utils a.la-site-header-cta { background: var(--color-accent); color: #fff; padding: 0.45rem 0.9rem; border-radius: var(--radius); }
+  & .la-site-header-utils a.la-site-header-cta:hover { opacity: 0.85; }
+  & nav { border-top: 1px solid var(--color-border); }
+  & nav ul { list-style: none; padding: 0 0.5rem; margin: 0 auto; max-width: var(--width-page); display: flex;
+      overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   & nav ul::-webkit-scrollbar { display: none; }
-  & nav a {
-    display: block; padding: 0.5rem 0.6rem; white-space: nowrap; font-size: 0.9rem;
-    color: var(--color-muted); text-decoration: none; border-bottom: 2px solid transparent;
-  }
-  & nav a:hover { color: var(--color-ink); border-bottom-color: var(--color-border); }
+  & nav li { flex: none; position: relative; }
+  & nav li + li::before { content: ""; position: absolute; left: 0; top: 50%; height: 1rem; margin-top: -0.5rem; border-left: 1px solid var(--color-border); }
+  & nav a { display: block; padding: 0.7rem 0.9rem; white-space: nowrap; font-size: 0.85rem; font-weight: 700;
+      letter-spacing: 0.04em; color: var(--color-accent); text-decoration: none; position: relative; }
+  & nav a::after { content: ""; position: absolute; left: 0.9rem; right: 0.9rem; bottom: 0.35rem; height: 2px;
+      background: var(--gradient-line); transform: scaleX(0); transition: transform 0.2s; }
+  & nav a:hover::after { transform: scaleX(1); }
   ${mq.md} {
-    & .la-site-header-inner { flex-direction: row; align-items: center; justify-content: space-between; padding: 0 1.5rem; }
-    & nav a { padding: 1rem 0.6rem; }
+    & .la-site-header-top { padding: 0.75rem 1.5rem; }
+    & .la-site-header-brand strong { font-size: 1.35rem; }
+    & nav ul { justify-content: center; }
+    & nav a { padding: 0.8rem 1.4rem; font-size: 0.875rem; }
+    & nav a::after { left: 1.4rem; right: 1.4rem; }
   }
 `
 )
@@ -50,52 +55,95 @@ export const SiteHeader: FC = () => (
     <a className="la-skip-link" href="#main">
       本文へ移動
     </a>
-    <div className={header.part("inner")}>
+    <div className={header.part("top")}>
       <Link href="/" className={header.part("brand")}>
-        {site.name}
+        <strong>{site.name}</strong>
+        <small>AKIHABARA LIBERAL ARTS</small>
       </Link>
-      <nav aria-label="主要なメニュー">
-        <ul>
-          {NAV_ITEMS.map((item) => (
-            <li key={item.href}>
-              <Link href={item.href}>{item.label}</Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
+      <div className={header.part("utils")}>
+        <Link href="/search/">検索</Link>
+        <Link href="/progress/">学習記録</Link>
+        <Link href="/courses/" className={header.part("cta")}>
+          コースで学ぶ
+        </Link>
+      </div>
     </div>
+    <nav aria-label="主要なメニュー">
+      <ul>
+        {NAV_ITEMS.map((item) => (
+          <li key={item.href}>
+            <Link href={item.href}>{item.label}</Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
   </header>
 )
 
 const footer = css(
   "site-footer",
   `
-  & { margin-top: auto; border-top: 1px solid var(--color-border); background: var(--color-surface);
-      font-size: 0.85rem; color: var(--color-muted); }
-  & .la-site-footer-inner { max-width: var(--width-page); margin: 0 auto; padding: 1.5rem 1rem;
-      display: grid; gap: 0.75rem; }
-  & ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
-  & a { color: var(--color-muted); }
-  ${mq.md} { & .la-site-footer-inner { padding: 2rem 1.5rem; } }
+  & { margin-top: auto; background: var(--color-accent); color: #fff; font-size: 0.85rem; position: relative; }
+  &::before { content: ""; position: absolute; inset: 0 0 auto; height: 4px; background: var(--gradient-line); }
+  & .la-site-footer-inner { max-width: var(--width-page); margin: 0 auto; padding: 2.5rem 1rem 2rem; display: grid; gap: 2rem; }
+  & .la-site-footer-brand strong { display: block; font-family: var(--font-serif); font-weight: 600; font-size: 1.3rem; letter-spacing: 0.1em; }
+  & .la-site-footer-brand small { font-family: var(--font-en); font-weight: 700; font-size: 0.6rem; letter-spacing: 0.18em; opacity: 0.7; }
+  & .la-site-footer-brand p { margin-top: 0.75rem; opacity: 0.8; font-size: 0.8rem; max-width: 26rem; }
+  & .la-site-footer-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+  & h2 { font-family: var(--font-en); font-size: 0.7rem; letter-spacing: 0.18em; opacity: 0.7; margin-bottom: 0.5rem; }
+  & ul { list-style: none; padding: 0; display: grid; gap: 0.35rem; }
+  & a { color: #fff; text-decoration: none; }
+  & a:hover { text-decoration: underline; }
+  & .la-site-footer-copy { font-family: var(--font-en); font-size: 0.7rem; letter-spacing: 0.1em; opacity: 0.7;
+      border-top: 1px solid rgba(255, 255, 255, 0.2); padding-top: 1rem; }
+  ${mq.md} {
+    & .la-site-footer-inner { grid-template-columns: 1fr 1fr; padding: 3.5rem 1.5rem 2.5rem; }
+    & .la-site-footer-copy { grid-column: 1 / -1; }
+  }
 `
 )
+
+const FOOTER_LINKS = [
+  {
+    title: "LEARN",
+    links: NAV_ITEMS,
+  },
+  {
+    title: "ABOUT",
+    links: [
+      { href: "/abilities/", label: "6つの能力" },
+      { href: "/progress/", label: "学習記録" },
+      { href: "/search/", label: "サイト内検索" },
+      { href: "/resources/", label: "参考文献" },
+      { href: "/about/", label: "このサイトについて" },
+    ],
+  },
+]
 
 export const SiteFooter: FC = () => (
   <footer className={footer.className}>
     <footer.Style />
     <div className={footer.part("inner")}>
-      <ul>
-        <li>
-          <Link href="/abilities/">6つの能力</Link>
-        </li>
-        <li>
-          <Link href="/resources/">参考文献</Link>
-        </li>
-        <li>
-          <Link href="/about/">このサイトについて</Link>
-        </li>
-      </ul>
-      <p>&copy; {site.name}</p>
+      <div className={footer.part("brand")}>
+        <strong>{site.name}</strong>
+        <small>AKIHABARA LIBERAL ARTS</small>
+        <p>{site.description}</p>
+      </div>
+      <div className={footer.part("cols")}>
+        {FOOTER_LINKS.map((col) => (
+          <div key={col.title}>
+            <h2>{col.title}</h2>
+            <ul>
+              {col.links.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href}>{l.label}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p className={footer.part("copy")}>&copy; {site.name}</p>
     </div>
   </footer>
 )
@@ -103,8 +151,8 @@ export const SiteFooter: FC = () => (
 const container = css(
   "container",
   `
-  & { width: 100%; max-width: var(--width-page); margin: 0 auto; padding: 1.5rem 1rem 3rem; }
-  ${mq.md} { & { padding: 2rem 1.5rem 4rem; } }
+  & { width: 100%; max-width: var(--width-page); margin: 0 auto; padding: 1.25rem 1rem 4rem; }
+  ${mq.md} { & { padding: 1.75rem 1.5rem 6rem; } }
 `
 )
 
@@ -118,11 +166,13 @@ export const Container: FC<{ children: ReactNode }> = ({ children }) => (
 const pageHeader = css(
   "page-header",
   `
-  & { margin-bottom: 2rem; display: grid; gap: 0.75rem; }
-  & .la-page-header-kicker { font-size: 0.85rem; color: var(--color-muted); font-weight: 600; letter-spacing: 0.05em; }
-  & h1 { font-size: 1.6rem; }
-  & .la-page-header-lead { color: var(--color-muted); max-width: var(--width-prose); }
-  ${mq.md} { & h1 { font-size: 2rem; } }
+  & { margin-bottom: 2.5rem; display: grid; gap: 0.9rem; }
+  & .la-page-header-kicker { display: flex; align-items: center; gap: 0.75rem; font-size: 0.8rem; font-weight: 700;
+      color: var(--color-accent); letter-spacing: 0.12em; }
+  & .la-page-header-kicker::before { content: ""; width: 2.5rem; height: 2px; background: var(--gradient-line); flex: none; }
+  & h1 { font-family: var(--font-serif); font-weight: 600; font-size: 1.65rem; line-height: 1.55; letter-spacing: 0.06em; color: var(--color-ink); }
+  & .la-page-header-lead { color: var(--color-muted); max-width: var(--width-prose); line-height: 1.9; }
+  ${mq.md} { & h1 { font-size: 2.2rem; } }
 `
 )
 

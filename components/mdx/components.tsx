@@ -15,13 +15,13 @@ const s = css(
   & .la-mdx-term { text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
   & .la-mdx-term:hover { text-decoration-style: solid; }
   & .la-mdx-cite { font-size: 0.78em; vertical-align: 0.1em; white-space: nowrap; margin-left: 0.15em; }
-  & .la-mdx-block { margin: 1.5rem 0; padding: 0.9rem 1.1rem; border-radius: var(--radius); border-left: 4px solid; }
+  & .la-mdx-block { margin: 1.75rem 0; padding: 1rem 1.25rem; border-radius: var(--radius); border-left: 4px solid; }
   & .la-mdx-block > :first-child { margin-top: 0; }
-  & .la-mdx-block-label { display: block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; margin-bottom: 0.25rem; }
+  & .la-mdx-block-label { display: block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; margin-bottom: 0.35rem; }
   & .la-mdx-note { background: var(--color-warn-soft); border-color: #d8b35c; }
   & .la-mdx-note .la-mdx-block-label { color: var(--color-warn); }
-  & .la-mdx-example { background: var(--color-surface); border-color: var(--color-border); border: 1px solid var(--color-border); border-left-width: 4px; }
-  & .la-mdx-example .la-mdx-block-label { color: var(--color-muted); }
+  & .la-mdx-example { background: var(--color-surface); border-color: var(--color-cyan); box-shadow: var(--shadow-card); }
+  & .la-mdx-example .la-mdx-block-label { color: #2b7f9e; }
   & .la-mdx-check { background: var(--color-ok-soft); border-color: var(--color-ok); }
   & .la-mdx-check .la-mdx-block-label { color: var(--color-ok); }
   & .la-mdx-think { background: var(--color-accent-soft); border-color: var(--color-accent); }
@@ -34,7 +34,7 @@ const s = css(
   & .la-mdx-claim-fact { color: var(--color-ok); }
   & .la-mdx-claim-theory { color: var(--color-accent); }
   & .la-mdx-claim-hypothesis { color: var(--color-warn); }
-  & .la-mdx-claim-interpretation { color: #6a3d9a; }
+  & .la-mdx-claim-interpretation { color: #b3246f; }
   & .la-mdx-claim > div { color: var(--color-ink); }
   & .la-mdx-blank { display: inline-block; min-width: 3.5em; padding: 0 0.5em; margin: 0 0.15em; border-bottom: 2px solid var(--color-ink); text-align: center; font-weight: 700; }
 `

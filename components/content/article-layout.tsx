@@ -9,7 +9,7 @@ const s = css(
   & > aside { display: grid; gap: 1rem; align-content: start; font-size: 0.9rem; }
   ${mq.lg} {
     & { grid-template-columns: minmax(0, 1fr) 16rem; gap: 3rem; }
-    & > aside { position: sticky; top: 1rem; max-height: calc(100dvh - 2rem); overflow-y: auto; }
+    & > aside { position: sticky; top: 7.5rem; max-height: calc(100dvh - 9rem); overflow-y: auto; }
   }
 `
 )

@@ -9,11 +9,11 @@ const s = css(
   & { display: flex; flex-wrap: wrap; gap: 0.375rem; align-items: center; list-style: none; padding: 0; }
   & .la-badges-level, & .la-badges-ability, & .la-badges-tag {
     display: inline-flex; align-items: center; gap: 0.25rem; font-size: 0.78rem; line-height: 1.4;
-    padding: 0.15rem 0.5rem; border-radius: 999px; border: 1px solid var(--color-border);
+    padding: 0.2rem 0.6rem; border-radius: 999px; border: 1px solid var(--color-border);
     background: var(--color-surface); color: var(--color-ink); text-decoration: none; white-space: nowrap;
   }
-  & .la-badges-level { border-color: var(--color-accent); color: var(--color-accent); font-weight: 600; }
-  & .la-badges-ability { background: var(--color-accent-soft); border-color: transparent; }
+  & .la-badges-level { border-color: var(--color-accent); background: var(--color-accent); color: #fff; font-weight: 700; }
+  & .la-badges-ability { background: var(--color-accent-soft); border-color: transparent; color: var(--color-accent); font-weight: 700; }
   & a.la-badges-ability:hover, & a.la-badges-tag:hover { border-color: var(--color-accent); }
   & .la-badges-label { color: var(--color-muted); font-size: 0.75rem; }
 `
@@ -23,6 +23,7 @@ export const LevelBadge: FC<{ level: number }> = ({ level }) => {
   const info = getTaxonomy().levels.find((l) => l.id === level)
   return (
     <span className={s.part("level")} title={info?.description}>
+      <s.Style />
       Lv.{level} {info?.name}
     </span>
   )
