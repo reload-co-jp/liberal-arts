@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0032",
+  "slug": "linguistic-relativity",
+  "title": "言語相対論",
+  "description": "言語相対論とは、話す言語の違いが、世界の捉え方や思考に影響を与えるという仮説。強い版と弱い版の区別、色の名前などの研究例を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "げんごそうたいろん",
+  "english": "linguistic relativity",
+  "disciplines": ["dsc_0012", "dsc_0014"],
+  "level": 3,
+  "definition": "人が使う言語の構造や語彙の違いが、その人の知覚・記憶・思考のしかたに影響を与えるという仮説。サピア＝ウォーフの仮説とも呼ばれる。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0025"],
+  "related": []
+}

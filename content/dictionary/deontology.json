@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0029",
+  "slug": "deontology",
+  "title": "義務論",
+  "description": "義務論とは、行為の正しさは結果ではなく、行為が義務や道徳的規則に従っているかで決まるとする倫理学の立場。カントの倫理学を中心に解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ぎむろん",
+  "english": "deontology",
+  "disciplines": ["dsc_0011"],
+  "level": 2,
+  "definition": "行為の正しさは、その結果の善し悪しではなく、行為が守るべき義務や道徳的な規則に従っているかどうかによって決まるとする倫理学の立場。代表的な論者にカントがいる。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0022"],
+  "related": [
+    {
+      "id": "dic_0030",
+      "kind": "contrast"
+    }
+  ]
+}

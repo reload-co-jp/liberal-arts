@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0013",
+  "slug": "language-and-meaning",
+  "title": "言葉と意味：言語は世界をどう切り分けるか",
+  "description": "語の音と意味の結びつきはなぜ言語ごとに違うのか。言語は思考に影響するのか。記号の恣意性と言語相対論を、色の名前などの例から学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0012", "dsc_0014"],
+  "level": 2,
+  "abilities": ["abstraction", "analogy", "context"],
+  "objectives": [
+    "毎日使っている言葉を、外から眺める視点を手に入れるため。",
+    "外国語の学習や翻訳で出会う「ずれ」を、体系的に理解するため。"
+  ],
+  "outcomes": [
+    "言語記号の恣意性を、例を挙げて説明できる。",
+    "語の意味が、他の語との区別によって決まることを説明できる。",
+    "言語相対論の強い版と弱い版を区別し、それぞれの評価を説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0031", "dic_0032"],
+  "exercises": ["exr_0020"],
+  "resources": ["res_0024", "res_0025"],
+  "related": []
+}

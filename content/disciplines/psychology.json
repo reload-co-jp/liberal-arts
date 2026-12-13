@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0014",
+  "slug": "psychology",
+  "title": "心理学",
+  "description": "人間や動物の心のはたらきと行動を、実験・観察・調査によって実証的に研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "social",
+  "order": 13,
+  "overview": "心理学は、知覚・記憶・思考・感情・発達・社会的行動などを、実験や観察にもとづいて研究する。19世紀後半に哲学から分かれて実験科学として成立した。生物学・情報科学と結びついた認知科学や神経科学、経済学と結びついた行動経済学など、隣接分野との交流が盛んである。",
+  "related": [
+    {
+      "id": "dsc_0004",
+      "kind": "background",
+      "note": "哲学から分かれて成立した"
+    },
+    {
+      "id": "dsc_0009",
+      "kind": "see-also"
+    }
+  ]
+}

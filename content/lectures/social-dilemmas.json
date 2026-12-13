@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0014",
+  "slug": "social-dilemmas",
+  "title": "社会的ジレンマ：一人ひとりは合理的なのに、なぜ全員が損をするのか",
+  "description": "個人の合理的な選択が集団にとって悪い結果を生む社会的ジレンマを、囚人のジレンマと共有地の悲劇を通して学び、協力を生む条件を考える講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0013", "dsc_0006"],
+  "level": 2,
+  "abilities": ["modeling", "abstraction", "analogy"],
+  "objectives": [
+    "環境問題や公共のルールなど、多くの社会問題に共通する構造を理解するため。",
+    "「みんなが協力すればよい」で終わらせず、協力が成り立つ条件を考えられるようになるため。"
+  ],
+  "outcomes": [
+    "社会的ジレンマの構造を、個人の利得と集団の利得の観点から説明できる。",
+    "囚人のジレンマで、相手の選択にかかわらず裏切りが得になる理由を説明できる。",
+    "協力を生むしくみ（繰り返し・評判・制度など）を挙げ、具体的な問題に当てはめられる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0033", "dic_0034", "dic_0035"],
+  "exercises": ["exr_0021", "exr_0022"],
+  "resources": ["res_0026", "res_0027", "res_0028"],
+  "related": []
+}

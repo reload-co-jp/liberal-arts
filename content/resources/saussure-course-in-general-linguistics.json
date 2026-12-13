@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0024",
+  "slug": "saussure-course-in-general-linguistics",
+  "kind": "book",
+  "source": "primary",
+  "title": "Cours de linguistique générale",
+  "authors": ["Ferdinand de Saussure"],
+  "year": 1916,
+  "publisher": "Payot",
+  "translations": [
+    {
+      "title": "一般言語学講義",
+      "translators": ["小林英夫"],
+      "publisher": "岩波書店",
+      "year": 1972
+    }
+  ],
+  "note": "ソシュールの没後、ジュネーヴ大学での講義をもとに弟子たちが編集・刊行した。言語記号の恣意性、シニフィアンとシニフィエの区別などを論じる。",
+  "status": "published"
+}

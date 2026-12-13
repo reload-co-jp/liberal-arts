@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0030",
+  "slug": "kahneman-thinking-fast-and-slow",
+  "kind": "book",
+  "source": "secondary",
+  "title": "Thinking, Fast and Slow",
+  "authors": ["Daniel Kahneman"],
+  "year": 2011,
+  "publisher": "Farrar, Straus and Giroux",
+  "translations": [
+    {
+      "title": "ファスト＆スロー：あなたの意思はどのように決まるか？",
+      "translators": ["村井章子"],
+      "publisher": "早川書房",
+      "year": 2012
+    }
+  ],
+  "note": "速く直観的な思考（システム1）と遅く熟慮的な思考（システム2）の区別を軸に、判断と意思決定の研究を一般向けにまとめた。",
+  "status": "published"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0021",
+  "slug": "mill-utilitarianism",
+  "kind": "book",
+  "source": "primary",
+  "title": "Utilitarianism",
+  "authors": ["John Stuart Mill"],
+  "year": 1863,
+  "publisher": "Parker, Son, and Bourn",
+  "translations": [
+    {
+      "title": "功利主義",
+      "translators": ["関口正司"],
+      "publisher": "岩波書店（岩波文庫）",
+      "year": 2021
+    }
+  ],
+  "note": "1861年に雑誌に連載され、1863年に単行本化された。最大幸福原理を擁護し、快楽には質の違いがあると論じた。",
+  "status": "published"
+}

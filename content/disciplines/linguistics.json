@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0012",
+  "slug": "linguistics",
+  "title": "言語学",
+  "description": "人間の言語の構造・意味・使われ方・変化を、具体的な言語のデータにもとづいて研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "humanities",
+  "order": 11,
+  "overview": "言語学は、音（音声学・音韻論）、語や文の組み立て（形態論・統語論）、意味（意味論）、文脈の中での使われ方（語用論）、言語の変化（歴史言語学）などを研究する。個別の言語の記述と、言語一般に共通する性質の解明の両方を目指す。",
+  "related": [
+    {
+      "id": "dsc_0014",
+      "kind": "see-also",
+      "note": "言語と思考の関係は心理学と共通の問い"
+    }
+  ]
+}

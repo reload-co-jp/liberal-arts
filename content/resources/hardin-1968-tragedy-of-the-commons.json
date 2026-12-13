@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0026",
+  "slug": "hardin-1968-tragedy-of-the-commons",
+  "kind": "article",
+  "source": "primary",
+  "title": "The Tragedy of the Commons",
+  "authors": ["Garrett Hardin"],
+  "year": 1968,
+  "journal": "Science, 162(3859), 1243–1248",
+  "doi": "10.1126/science.162.3859.1243",
+  "note": "共有の牧草地の比喩によって、個人の合理的な行動が共有資源を枯渇させる構造を論じた論文。",
+  "status": "published"
+}

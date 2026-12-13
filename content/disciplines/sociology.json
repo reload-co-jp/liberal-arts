@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0013",
+  "slug": "sociology",
+  "title": "社会学",
+  "description": "人々の相互行為から、集団・組織・制度・社会全体のしくみと変化までを研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "social",
+  "order": 12,
+  "overview": "社会学は、個人の行為が集まることで、誰も意図しなかった社会的な結果がどのように生じるのか、また社会の制度や規範が個人の行為をどのように方向づけるのかを研究する。統計的な社会調査と、聞き取りや観察による質的な調査の両方を用いる。",
+  "related": [
+    {
+      "id": "dsc_0006",
+      "kind": "see-also",
+      "note": "協力や制度の分析では経済学と方法を共有する"
+    },
+    {
+      "id": "dsc_0003",
+      "kind": "see-also",
+      "note": "社会調査では統計学の手法を用いる"
+    }
+  ]
+}

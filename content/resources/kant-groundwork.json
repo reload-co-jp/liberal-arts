@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0022",
+  "slug": "kant-groundwork",
+  "kind": "book",
+  "source": "primary",
+  "title": "Grundlegung zur Metaphysik der Sitten",
+  "authors": ["Immanuel Kant"],
+  "year": 1785,
+  "translations": [
+    {
+      "title": "道徳形而上学の基礎づけ",
+      "translators": ["中山元"],
+      "publisher": "光文社（光文社古典新訳文庫）",
+      "year": 2012
+    }
+  ],
+  "note": "定言命法の定式（普遍的法則の定式、人間性の定式など）が示される、カント倫理学の入門的な著作。",
+  "status": "published"
+}

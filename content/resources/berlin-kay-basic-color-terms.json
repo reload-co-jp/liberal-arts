@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0025",
+  "slug": "berlin-kay-basic-color-terms",
+  "kind": "book",
+  "source": "primary",
+  "title": "Basic Color Terms: Their Universality and Evolution",
+  "authors": ["Brent Berlin", "Paul Kay"],
+  "year": 1969,
+  "publisher": "University of California Press",
+  "note": "多数の言語の基本色彩語を比較し、色の名前の数と種類に普遍的な傾向があると論じた研究。",
+  "status": "published"
+}

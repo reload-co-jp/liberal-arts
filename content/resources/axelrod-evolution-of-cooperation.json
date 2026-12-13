@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0028",
+  "slug": "axelrod-evolution-of-cooperation",
+  "kind": "book",
+  "source": "primary",
+  "title": "The Evolution of Cooperation",
+  "authors": ["Robert Axelrod"],
+  "year": 1984,
+  "publisher": "Basic Books",
+  "translations": [
+    {
+      "title": "つきあい方の科学：バクテリアから国際関係まで",
+      "translators": ["松田裕之"],
+      "publisher": "ミネルヴァ書房",
+      "year": 1998
+    }
+  ],
+  "note": "繰り返し囚人のジレンマのコンピューター選手権を通じて、「しっぺ返し」戦略の強さと協力が生まれる条件を論じた。",
+  "status": "published"
+}
