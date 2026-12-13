@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0017",
+  "slug": "primary-source",
+  "title": "一次史料",
+  "description": "一次史料とは、出来事と同時代に当事者や目撃者によって作られた記録。二次史料との違いと、一次史料にも偏りがある点を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "いちじしりょう",
+  "english": "primary source",
+  "disciplines": ["dsc_0005"],
+  "level": 1,
+  "definition": "調べたい出来事と同時代に、当事者や直接の見聞者によって作成された文書・記録・遺物など。後の時代に一次史料をもとに書かれた著作は二次史料と呼ばれる。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0013"],
+  "related": []
+}

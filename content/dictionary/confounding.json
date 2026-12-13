@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0011",
+  "slug": "confounding",
+  "title": "交絡",
+  "description": "交絡とは、原因と結果の両方に影響する第三の要因のために、見かけの関連が生じたり歪んだりすること。具体例と対処法を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "こうらく",
+  "english": "confounding",
+  "disciplines": ["dsc_0003"],
+  "level": 2,
+  "definition": "調べたい原因と結果の両方に影響する別の要因（交絡因子）が存在するために、両者の関連が実際の因果効果と食い違って見えること。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0008"],
+  "related": [
+    { "id": "dic_0009", "kind": "background" },
+    {
+      "id": "dic_0013",
+      "kind": "see-also",
+      "note": "交絡を設計によって取り除く方法"
+    }
+  ]
+}

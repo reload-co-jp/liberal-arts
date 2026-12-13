@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0009",
+  "slug": "hill-1965-association-or-causation",
+  "status": "published",
+  "kind": "article",
+  "source": "primary",
+  "title": "The Environment and Disease: Association or Causation?",
+  "authors": ["Austin Bradford Hill"],
+  "year": 1965,
+  "journal": "Proceedings of the Royal Society of Medicine, 58(5), 295–300",
+  "note": "観察された関連から因果関係を判断する際の観点（強さ・一貫性・時間的順序・量反応関係など）を示した講演録。いわゆる「ヒルの基準」の出典。"
+}

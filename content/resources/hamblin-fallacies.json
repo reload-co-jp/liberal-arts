@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0014",
+  "slug": "hamblin-fallacies",
+  "status": "published",
+  "kind": "book",
+  "source": "secondary",
+  "title": "Fallacies",
+  "authors": ["Charles Leonard Hamblin"],
+  "year": 1970,
+  "publisher": "Methuen",
+  "note": "アリストテレス以来の誤謬論の歴史を批判的に検討し、現代の議論研究（議論学）の出発点となった研究書。"
+}

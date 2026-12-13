@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0013",
+  "slug": "bloch-historians-craft",
+  "status": "published",
+  "kind": "book",
+  "source": "secondary",
+  "title": "Apologie pour l'histoire ou Métier d'historien",
+  "authors": ["Marc Bloch"],
+  "year": 1949,
+  "publisher": "Armand Colin",
+  "translations": [
+    {
+      "title": "歴史のための弁明：歴史家の仕事",
+      "translators": ["松村剛"],
+      "publisher": "岩波書店",
+      "year": 2004
+    }
+  ],
+  "note": "著者の没後に刊行された未完の方法論。史料の観察と批判、証言の誤りや偽造の見抜き方を論じる。"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0012",
+  "slug": "reverse-causation",
+  "title": "逆因果",
+  "description": "逆因果とは、原因と考えた事象が実は結果であり、因果の向きが想定と逆になっていること。事例と見分け方を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ぎゃくいんが",
+  "english": "reverse causation",
+  "disciplines": ["dsc_0003", "dsc_0007"],
+  "level": 2,
+  "definition": "AがBの原因だと考えていたが、実際にはBがAの原因である（因果の向きが逆である）こと。相関だけでは因果の向きを区別できないために起こる誤認。",
+  "similar": [],
+  "opposite": [],
+  "broader": ["dic_0010"],
+  "narrower": [],
+  "resources": ["res_0009"],
+  "related": [{ "id": "dic_0011", "kind": "see-also" }]
+}

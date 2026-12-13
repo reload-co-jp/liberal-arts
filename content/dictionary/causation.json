@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0010",
+  "slug": "causation",
+  "title": "因果関係",
+  "description": "因果関係とは、一方の事象を変化させると他方の事象が変化するという関係。相関との違いや、因果を確かめる方法を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "いんがかんけい",
+  "english": "causation",
+  "disciplines": ["dsc_0007", "dsc_0003"],
+  "level": 2,
+  "definition": "ある事象（原因）を変化させたとき、それに応じて別の事象（結果）が変化するという関係。観察された相関だけからは確定できず、介入や比較の設計によって確かめる。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": ["dic_0012"],
+  "resources": ["res_0008", "res_0009"],
+  "related": []
+}
