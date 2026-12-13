@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0063",
+  "slug": "heliocentrism",
+  "title": "地動説",
+  "description": "地動説（太陽中心説）とは、地球を含む惑星が太陽の周りを回っているとする宇宙の体系。天動説との比較と、受け入れられるまでの経緯を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ちどうせつ",
+  "english": "heliocentrism",
+  "disciplines": ["dsc_0024"],
+  "level": 1,
+  "definition": "太陽を中心に、地球を含む惑星がその周りを公転し、地球は自転しているとする宇宙の体系。16世紀にコペルニクスが数学的な体系として示し、17世紀にケプラーやガリレオによって発展した。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0049", "res_0050", "res_0051"],
+  "related": []
+}

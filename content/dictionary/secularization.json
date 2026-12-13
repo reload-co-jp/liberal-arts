@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0058",
+  "slug": "secularization",
+  "title": "世俗化",
+  "description": "世俗化とは、近代化にともなって、宗教が社会や個人の生活に及ぼす影響力が弱まっていく過程。世俗化論とその批判を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "せぞくか",
+  "english": "secularization",
+  "disciplines": ["dsc_0022", "dsc_0013"],
+  "level": 2,
+  "definition": "社会の近代化にともない、政治・教育・科学などの領域が宗教の権威から独立し、宗教が社会や個人の生活に及ぼす影響力が相対的に弱まっていく過程。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0047"],
+  "related": []
+}

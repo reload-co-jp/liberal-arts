@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0023",
+  "slug": "medicine",
+  "title": "医学",
+  "description": "人間の病気の原因・診断・治療・予防を、生物学と統計的な証拠にもとづいて研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "natural",
+  "order": 22,
+  "overview": "医学は、人体のしくみを研究する基礎医学、患者の診断と治療を行う臨床医学、集団の健康を扱う社会医学・疫学などからなる。20世紀後半以降、治療の効果を臨床試験などの統計的な証拠によって判断する「根拠にもとづく医療」の考え方が広まった。",
+  "related": [
+    {
+      "id": "dsc_0009",
+      "kind": "background"
+    },
+    {
+      "id": "dsc_0003",
+      "kind": "see-also",
+      "note": "診断や治療効果の評価に統計学を用いる"
+    }
+  ]
+}

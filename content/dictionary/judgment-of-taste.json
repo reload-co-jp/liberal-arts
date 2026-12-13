@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0053",
+  "slug": "judgment-of-taste",
+  "title": "趣味判断",
+  "description": "趣味判断とは、「これは美しい」という判断のこと。主観的な快にもとづきながら、他人にも同意を求めるという性格を、カントの議論にそって解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "しゅみはんだん",
+  "english": "judgment of taste",
+  "disciplines": ["dsc_0020", "dsc_0004"],
+  "level": 3,
+  "definition": "ある対象を「美しい」と判断すること。カントは、それが個人の快の感情にもとづく主観的な判断でありながら、すべての人の同意を要求するという特徴をもつと論じた。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0041"],
+  "related": []
+}

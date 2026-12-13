@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0048",
+  "slug": "gigerenzer-calculated-risks",
+  "kind": "book",
+  "source": "secondary",
+  "title": "Calculated Risks: How to Know When Numbers Deceive You",
+  "authors": ["Gerd Gigerenzer"],
+  "year": 2002,
+  "publisher": "Simon & Schuster",
+  "note": "医療検査の結果などを、確率ではなく自然な頻度（「1000人中何人」）で表すと、正しく理解しやすくなることを示した一般向けの著作。",
+  "status": "published"
+}

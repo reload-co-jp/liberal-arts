@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0023",
+  "slug": "studying-religion",
+  "title": "宗教を研究する：信じることを外から理解する",
+  "description": "宗教の教えの真偽を判定せずに、宗教を学問として研究することはどのようにして可能か。聖と俗、宗教と社会、世俗化の考え方を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0022", "dsc_0013"],
+  "level": 2,
+  "abilities": ["context", "abstraction", "analogy"],
+  "objectives": [
+    "世界のニュースや歴史に深く関わる宗教を、偏見なく理解する手がかりを得るため。",
+    "初詣や葬儀など、身近な慣習の意味を、社会との関係から考えられるようになるため。"
+  ],
+  "outcomes": [
+    "宗教学が、特定の信仰の立場によらずに宗教を研究する方法を説明できる。",
+    "デュルケームの聖と俗の区別を、身近な例に当てはめて説明できる。",
+    "世俗化論の内容と、それに対する批判を説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0057", "dic_0058"],
+  "exercises": ["exr_0033"],
+  "resources": ["res_0046", "res_0047"],
+  "related": []
+}

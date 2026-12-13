@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0042",
+  "slug": "danto-1964-artworld",
+  "kind": "article",
+  "source": "primary",
+  "title": "The Artworld",
+  "authors": ["Arthur C. Danto"],
+  "year": 1964,
+  "journal": "The Journal of Philosophy, 61(19), 571–584",
+  "doi": "10.2307/2022937",
+  "note": "見た目では区別できない日用品と芸術作品を分けるのは、芸術についての理論と歴史の雰囲気（アートワールド）であると論じた論文。",
+  "status": "published"
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0052",
+  "slug": "tobler-1970-detroit",
+  "kind": "article",
+  "source": "primary",
+  "title": "A Computer Movie Simulating Urban Growth in the Detroit Region",
+  "authors": ["Waldo R. Tobler"],
+  "year": 1970,
+  "journal": "Economic Geography, 46 (Supplement), 234–240",
+  "doi": "10.2307/143141",
+  "note": "「すべてのものは他のすべてのものと関係しているが、近いものほど強く関係している」という、のちに「地理学の第一法則」と呼ばれる一文を含む。",
+  "status": "published"
+}

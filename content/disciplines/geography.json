@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0025",
+  "slug": "geography",
+  "title": "地理学",
+  "description": "地表の自然と人間の活動が、場所や地域によってどのように異なり、互いに関係し合っているかを研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "social",
+  "order": 24,
+  "overview": "地理学は、地形や気候を扱う自然地理学と、人口・都市・経済・文化の空間的な分布を扱う人文地理学からなる。「どこで」「なぜそこで」という問いを中心に、地図や地理情報システム（GIS）を用いて空間的なパターンを分析する。",
+  "related": [
+    {
+      "id": "dsc_0019",
+      "kind": "see-also"
+    },
+    {
+      "id": "dsc_0003",
+      "kind": "see-also",
+      "note": "空間データの分析に統計学を用いる"
+    }
+  ]
+}

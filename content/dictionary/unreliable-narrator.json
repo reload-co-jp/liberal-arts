@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0055",
+  "slug": "unreliable-narrator",
+  "title": "信頼できない語り手",
+  "description": "信頼できない語り手とは、物語を語る語り手の説明が、誤解・偏見・うそなどのために、そのまま信じられないように書かれている語りの技法。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "しんらいできないかたりて",
+  "english": "unreliable narrator",
+  "disciplines": ["dsc_0021"],
+  "level": 2,
+  "definition": "物語の語り手の語る内容や評価が、作品全体の示すところと食い違っており、読者がその語りをそのまま信じることができないように書かれている場合の語り手。文学研究者ブースが概念化した。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0043", "res_0045"],
+  "related": [
+    {
+      "id": "dic_0016",
+      "kind": "see-also",
+      "note": "証言の信頼性を検討する方法"
+    }
+  ]
+}

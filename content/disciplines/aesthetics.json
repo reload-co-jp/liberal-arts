@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0020",
+  "slug": "aesthetics",
+  "title": "美学・芸術学",
+  "description": "美や芸術とは何か、芸術作品はどのように経験され評価されるのかを研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "humanities",
+  "order": 19,
+  "overview": "美学は、美しさや崇高さなどの経験と、それについての判断の性質を哲学的に検討する。芸術学は、絵画・音楽・演劇・映画などの作品と、それを生み出し受け入れる制度や歴史を研究する。何が芸術とみなされるかという問い自体が、近代以降大きく揺れ動いてきた。",
+  "related": [
+    {
+      "id": "dsc_0004",
+      "kind": "background",
+      "note": "美学は哲学の一部門として成立した"
+    },
+    {
+      "id": "dsc_0021",
+      "kind": "see-also"
+    }
+  ]
+}

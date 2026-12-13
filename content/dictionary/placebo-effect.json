@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0062",
+  "slug": "placebo-effect",
+  "title": "プラセボ効果",
+  "description": "プラセボ効果とは、薬としての成分を含まない偽の薬（プラセボ）を服用しても、症状が改善したように感じられたり、実際に改善したりする現象。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ぷらせぼこうか",
+  "english": "placebo effect",
+  "disciplines": ["dsc_0023", "dsc_0014"],
+  "level": 2,
+  "definition": "薬理作用のない偽薬（プラセボ）や偽の処置を受けたときに、治療を受けたという期待などによって、症状が改善したり改善したと感じられたりする現象。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": [],
+  "related": [
+    {
+      "id": "dic_0013",
+      "kind": "see-also"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0021",
+  "slug": "what-is-art",
+  "title": "芸術とは何か：模倣・美・制度",
+  "description": "便器は芸術作品になりうるのか。模倣説、カントの美的判断の分析、芸術の制度論をたどり、「芸術とは何か」という問いへの答え方を比べる講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0020", "dsc_0004"],
+  "level": 2,
+  "abilities": ["abstraction", "critical", "context"],
+  "objectives": [
+    "美術館や展覧会で出会う作品を、自分なりの観点で考えられるようになるため。",
+    "定義が揺れ動く概念を、複数の理論を比べながら検討する練習をするため。"
+  ],
+  "outcomes": [
+    "芸術の模倣説の考え方と、その限界を説明できる。",
+    "カントの趣味判断の特徴を、日常の好みの判断と対比して説明できる。",
+    "芸術の制度論が、どのような作品を説明するために生まれたかを説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0052", "dic_0053", "dic_0054"],
+  "exercises": ["exr_0031"],
+  "resources": ["res_0041", "res_0042"],
+  "related": []
+}

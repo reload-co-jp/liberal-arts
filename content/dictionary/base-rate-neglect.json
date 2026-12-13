@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0060",
+  "slug": "base-rate-neglect",
+  "title": "基準率の無視",
+  "description": "基準率の無視とは、確率を判断するときに、そもそもの割合（基準率）を考慮せず、目の前の具体的な情報だけで判断してしまう傾向。検査結果の例で解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "きじゅんりつのむし",
+  "english": "base rate neglect",
+  "disciplines": ["dsc_0014", "dsc_0003", "dsc_0023"],
+  "level": 2,
+  "definition": "ある事例が特定のグループに属する確率を判断するときに、そのグループが全体に占める割合（基準率）を軽視し、事例についての個別の情報だけにもとづいて判断してしまう傾向。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0048", "res_0029"],
+  "related": []
+}

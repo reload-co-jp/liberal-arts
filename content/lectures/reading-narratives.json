@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0022",
+  "slug": "reading-narratives",
+  "title": "物語を読む：語り手・視点・解釈",
+  "description": "物語は誰が、どの視点から語っているのか。作者の意図は解釈をどこまで決めるのか。語り手と解釈の問題を、「藪の中」などの例から学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0021"],
+  "level": 2,
+  "abilities": ["critical", "explanation", "analogy"],
+  "objectives": [
+    "小説や映画、ニュースの記事を、「誰がどの立場から語っているか」に注意して読めるようになるため。",
+    "作品の解釈について、根拠を示して他の人と議論できるようになるため。"
+  ],
+  "outcomes": [
+    "作者と語り手の違いを説明できる。",
+    "信頼できない語り手の例を挙げ、読者がそれに気づく手がかりを説明できる。",
+    "作者の意図と作品の解釈の関係について、複数の立場を説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0055", "dic_0056"],
+  "exercises": ["exr_0032"],
+  "resources": ["res_0045", "res_0043", "res_0044"],
+  "related": [
+    {
+      "id": "lec_0006",
+      "kind": "see-also",
+      "note": "食い違う証言をどう扱うか"
+    }
+  ]
+}

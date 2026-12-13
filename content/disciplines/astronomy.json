@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0024",
+  "slug": "astronomy",
+  "title": "天文学",
+  "description": "恒星・惑星・銀河などの天体と、宇宙全体の構造と歴史を、観測と物理法則によって研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "natural",
+  "order": 23,
+  "overview": "天文学は、最も古い学問の一つであり、暦の作成や航海のための観測から始まった。16〜17世紀の地動説の確立は、近代科学の成立と深く結びついている。現在では、電磁波や重力波など多様な手段による観測と、物理学の理論を組み合わせて宇宙を研究している。",
+  "related": [
+    {
+      "id": "dsc_0008",
+      "kind": "background",
+      "note": "天体の運動や性質は物理法則で説明される"
+    },
+    {
+      "id": "dsc_0007",
+      "kind": "see-also",
+      "note": "理論の選択の歴史的事例を提供する"
+    }
+  ]
+}

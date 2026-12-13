@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0041",
+  "slug": "kant-critique-of-judgment",
+  "kind": "book",
+  "source": "primary",
+  "title": "Kritik der Urteilskraft",
+  "authors": ["Immanuel Kant"],
+  "year": 1790,
+  "translations": [
+    {
+      "title": "判断力批判",
+      "translators": ["熊野純彦"],
+      "publisher": "作品社",
+      "year": 2015
+    }
+  ],
+  "note": "美しいものについての判断（趣味判断）が、関心を離れた満足にもとづき、主観的でありながら他者の同意を求めるという特徴をもつことを論じた。",
+  "status": "published"
+}

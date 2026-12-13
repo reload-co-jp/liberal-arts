@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0065",
+  "slug": "map-projection",
+  "title": "地図投影法",
+  "description": "地図投影法とは、球面である地球の表面を平面の地図に表す方法。面積・角度・距離のすべてを同時に正しく表すことはできない理由と、主な投影法を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ちずとうえいほう",
+  "english": "map projection",
+  "disciplines": ["dsc_0025", "dsc_0002"],
+  "level": 2,
+  "definition": "球面である地球の表面を平面上に写す方法。平面に広げる際に必ずゆがみが生じるため、面積・角度・距離などのうち、どの性質を正しく保つかによってさまざまな投影法がある。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0053"],
+  "related": []
+}

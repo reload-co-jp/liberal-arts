@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0061",
+  "slug": "bayes-theorem",
+  "title": "ベイズの定理",
+  "description": "ベイズの定理とは、新しい証拠を得たときに、仮説が正しい確率をどのように更新すべきかを表す確率の定理。事前確率・尤度・事後確率の関係を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "べいずのていり",
+  "english": "Bayes' theorem",
+  "disciplines": ["dsc_0003", "dsc_0002"],
+  "level": 3,
+  "definition": "証拠が得られたあとの仮説の確率（事後確率）は、証拠を得る前の仮説の確率（事前確率）と、仮説が正しいときにその証拠が得られる確率（尤度）の積に比例する、という確率の関係。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0048"],
+  "related": [
+    {
+      "id": "dic_0060",
+      "kind": "application"
+    }
+  ]
+}

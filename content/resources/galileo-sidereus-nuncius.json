@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0051",
+  "slug": "galileo-sidereus-nuncius",
+  "kind": "book",
+  "source": "primary",
+  "title": "Sidereus Nuncius",
+  "authors": ["Galileo Galilei"],
+  "year": 1610,
+  "translations": [
+    {
+      "title": "星界の報告",
+      "translators": ["山田慶兒", "谷泰"],
+      "publisher": "岩波書店（岩波文庫）",
+      "year": 1976
+    }
+  ],
+  "note": "望遠鏡による月面の凹凸、木星の衛星などの観測を報告した。金星の満ち欠けの観測は、この書の刊行後に報告された。",
+  "status": "published"
+}

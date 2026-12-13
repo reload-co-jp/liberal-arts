@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0021",
+  "slug": "literature",
+  "title": "文学",
+  "description": "詩・小説・戯曲などの言語芸術を、表現・構造・歴史・解釈の観点から研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "humanities",
+  "order": 20,
+  "overview": "文学研究は、作品の言葉の使い方や物語の構造を分析し、作品が書かれた歴史的・社会的背景を明らかにし、作品の意味を解釈する。誰の視点から語られているか、作者の意図は解釈をどこまで決めるのか、といった問いは、作品を読むことそのものについての反省を含む。",
+  "related": [
+    {
+      "id": "dsc_0012",
+      "kind": "see-also",
+      "note": "言葉の構造と意味の研究を共有する"
+    },
+    {
+      "id": "dsc_0005",
+      "kind": "see-also"
+    }
+  ]
+}

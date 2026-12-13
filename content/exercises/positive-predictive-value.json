@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/exercises.schema.json",
+  "id": "exr_0034",
+  "slug": "positive-predictive-value",
+  "title": "陽性的中率を計算する",
+  "description": "有病率・感度・偽陽性率が与えられた検査について、陽性と判定された人が実際に病気である割合を「1000人あたり」で計算する穴埋め問題。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0023", "dsc_0003"],
+  "level": 3,
+  "abilities": ["modeling", "critical"],
+  "measures": "application",
+  "purpose": "基準率（有病率）を考慮して、検査が陽性の人が実際に病気である割合を計算できるかを確認する。",
+  "premises": [
+    "答えは半角または全角の数字で書く。",
+    "割合は、小数点以下を四捨五入した整数の百分率で答える。"
+  ],
+  "gradingVersion": 1,
+  "task": {
+    "format": "fill",
+    "blanks": [
+      {
+        "id": "A",
+        "accept": ["20", "20人"]
+      },
+      {
+        "id": "B",
+        "accept": ["19", "19人"]
+      },
+      {
+        "id": "C",
+        "accept": ["49", "49人"]
+      },
+      {
+        "id": "D",
+        "accept": ["28", "28%", "28％"]
+      }
+    ]
+  },
+  "resources": ["res_0048"],
+  "related": []
+}

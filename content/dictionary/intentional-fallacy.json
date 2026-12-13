@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0056",
+  "slug": "intentional-fallacy",
+  "title": "意図の誤謬",
+  "description": "意図の誤謬とは、作品の意味や価値を、作者が何を意図していたかによって判断することへの批判。作者の意図と解釈の関係をめぐる議論を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "いとのごびゅう",
+  "english": "intentional fallacy",
+  "disciplines": ["dsc_0021", "dsc_0020"],
+  "level": 3,
+  "definition": "文学作品の意味や価値を判断する基準として作者の意図を用いることは誤りだ、とする批評上の主張。1946年にウィムサットとビアズリーが論文で提起した。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0044"],
+  "related": [
+    {
+      "id": "dic_0043",
+      "kind": "see-also",
+      "note": "立法者の意図と法の解釈"
+    }
+  ]
+}

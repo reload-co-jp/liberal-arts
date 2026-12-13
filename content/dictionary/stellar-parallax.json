@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0064",
+  "slug": "stellar-parallax",
+  "title": "年周視差",
+  "description": "年周視差とは、地球が太陽の周りを公転することで、近くの恒星の見かけの位置が1年周期でわずかにずれて見える現象。地動説との関係を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ねんしゅうしさ",
+  "english": "stellar parallax",
+  "disciplines": ["dsc_0024"],
+  "level": 2,
+  "definition": "地球が太陽の周りを公転するために、比較的近い恒星の見かけの位置が、遠くの恒星を背景として1年周期でわずかに移動して見える現象。その角度から恒星までの距離が求められる。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0050"],
+  "related": [
+    {
+      "id": "dic_0063",
+      "kind": "background"
+    }
+  ]
+}
