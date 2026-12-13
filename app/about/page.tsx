@@ -17,7 +17,7 @@ import { mq } from "@/lib/style/tokens"
 
 export const metadata = pageMetadata({
   title: "このサイトについて",
-  description: `${site.name}の目的、「教養」の考え方、学習レベル、コンテンツの種類と使い方、演習と評価、記述と出典の方針、学習記録の扱いについて。`,
+  description: `${site.name}の学問分野の捉え方、学習レベル、コンテンツの種類と使い方、演習と評価、記述と出典の方針、学習記録の扱いについて。`,
   path: "/about/",
 })
 
@@ -59,8 +59,6 @@ const s = css(
 )
 
 const SECTIONS = [
-  { id: "purpose", text: "目的" },
-  { id: "liberal-arts", text: "「教養」とは何か" },
   { id: "disciplines", text: "学問分野の捉え方" },
   { id: "levels", text: "学習レベル" },
   { id: "contents", text: "コンテンツの種類" },
@@ -167,44 +165,11 @@ const AboutPage = () => {
         <div className={s.className}>
           <s.Style />
 
-          <Section id="purpose" en="PURPOSE" title="目的">
-            <p>
-              {site.name}
-              は、人文科学・社会科学・自然科学・数理科学・情報科学にわたる幅広い学問分野の知識を体系的に学び、
-              <strong>まだ知らない事象を理解し、分析し、説明する力</strong>
-              を身につけるための、だれでも無料で利用できる教育サイトである。
-            </p>
-            <p>
-              ここで目指すのは、知識を多く覚えることではない。ある分野で学んだ考え方を別の分野や現実の問題に当てはめ、筋道を立てて考え、他者に説明できるようになること。そのために、講義で知識を学ぶだけでなく、知識を使う演習を重視している。
-            </p>
-          </Section>
-
-          <Section id="liberal-arts" en="LIBERAL ARTS" title="「教養」とは何か">
-            <p>
-              本サイトでは「教養」を、次の6つの能力の総体と考える。それぞれを独立した評価軸として扱い、すべての演習で評価対象の能力を明示している。
-            </p>
-            <ul className={`${s.part("grid")} ${s.part("cols2")}`}>
-              {taxonomy.abilities.map((a, i) => (
-                <li key={a.id}>
-                  <h3>
-                    <span className={s.part("num")}>
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
-                    <Link href={`/abilities/${a.id}/`}>{a.name}</Link>
-                  </h3>
-                  <p>{a.description}</p>
-                  <p className={s.part("meta")}>
-                    評価する演習{" "}
-                    {
-                      exercises.filter((e) => e.data.abilities.includes(a.id))
-                        .length
-                    }
-                    問
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </Section>
+          <p>
+            {site.name}からのメッセージ、サイトの目的、「教養」の考え方は
+            <Link href="/introduction/">はじめに</Link>
+            にまとめている。このページでは、学問分野の捉え方やコンテンツの種類、学び方、評価や記述の方針を説明する。
+          </p>
 
           <Section id="disciplines" en="DISCIPLINES" title="学問分野の捉え方">
             <p>
