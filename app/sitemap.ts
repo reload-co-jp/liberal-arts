@@ -16,6 +16,7 @@ const sitemap = (): MetadataRoute.Sitemap => {
     "/topics/",
     "/abilities/",
     "/resources/",
+    "/introduction/",
     "/about/",
   ]
   const entries = CONTENT_TYPES.filter((t) => t !== "resource").flatMap((t) =>

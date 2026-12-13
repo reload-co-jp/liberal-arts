@@ -111,6 +111,7 @@ const FOOTER_LINKS = [
   {
     title: "ABOUT",
     links: [
+      { href: "/introduction/", label: "はじめに" },
       { href: "/abilities/", label: "6つの能力" },
       { href: "/progress/", label: "学習記録" },
       { href: "/search/", label: "サイト内検索" },
