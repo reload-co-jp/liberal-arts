@@ -25,8 +25,8 @@ const hero = css(
   /* 斜めに重なる淡い面（装飾） */
   & .la-hero-planes { position: absolute; inset: 0; pointer-events: none;
     background:
-      linear-gradient(118deg, transparent 0 48%, rgba(92, 173, 202, 0.07) 48% 62%, transparent 62%),
-      linear-gradient(152deg, transparent 0 58%, rgba(241, 75, 162, 0.05) 58% 74%, transparent 74%),
+      linear-gradient(118deg, transparent 0 48%, rgba(217, 164, 65, 0.07) 48% 62%, transparent 62%),
+      linear-gradient(152deg, transparent 0 58%, rgba(201, 98, 63, 0.05) 58% 74%, transparent 74%),
       linear-gradient(28deg, transparent 0 70%, rgba(162, 32, 65, 0.035) 70% 86%, transparent 86%); }
   & .la-hero-shard { position: absolute; pointer-events: none; background: var(--gradient-line); opacity: 0.85; }
   & .la-hero-shard.s1 { width: 3.2rem; height: 3.2rem; right: 8%; top: 14%; clip-path: polygon(50% 0, 100% 60%, 30% 100%); }

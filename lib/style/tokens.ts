@@ -13,9 +13,9 @@ export const tokens = {
     /** 主色（えんじ） */
     accent: "#a22041",
     accentSoft: "#f8eaed",
-    /** グラデーションの両端 */
-    cyan: "#5cadca",
-    pink: "#f14ba2",
+    /** グラデーションの両端（えんじ→金） */
+    gradStart: "#a22041",
+    gradEnd: "#d9a441",
     focus: "#2f6fd0",
     ok: "#1f7a4d",
     okSoft: "#e6f3ec",
@@ -25,8 +25,8 @@ export const tokens = {
     warnSoft: "#fbf3e2",
   },
   gradient: {
-    /** 見出し下線・カード上辺などに使う水色→ピンクの帯 */
-    line: "linear-gradient(90deg, #5cadca 5%, #edb1cd 50%, #f14ba2 95%)",
+    /** 見出し下線・カード上辺などに使うえんじ→金の帯 */
+    line: "linear-gradient(90deg, #a22041 5%, #c9623f 50%, #d9a441 95%)",
   },
   font: {
     sans: 'var(--nf-sans), "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, system-ui, sans-serif',
