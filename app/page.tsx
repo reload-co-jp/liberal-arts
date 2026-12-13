@@ -70,10 +70,7 @@ const HomePage = () => {
           </div>
         </div>
 
-        <form
-          action={`${process.env.NODE_ENV === "production" ? "/liberal-arts" : ""}/search/`}
-          role="search"
-        >
+        <form action="/search/" role="search">
           <label htmlFor="home-q" className="la-visually-hidden">
             サイト内検索
           </label>

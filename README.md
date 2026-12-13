@@ -87,4 +87,9 @@ app/             ページ
 ## 公開
 
 `main` への push で GitHub Pages にデプロイされます（`.github/workflows/deploy.yml`）。
-公開 URL は `NEXT_PUBLIC_SITE_URL`（既定値 `https://reload-co-jp.github.io/liberal-arts`）、basePath は `next.config.js` と `lib/site.ts` で設定しています。
+独自ドメイン **https://la.reload.co.jp** で公開します（`public/CNAME`）。公開 URL は `lib/site.ts`（`NEXT_PUBLIC_SITE_URL` で上書き可）で設定しています。
+
+初回のみ以下が必要です。
+
+1. DNS：`la.reload.co.jp` の CNAME レコードを `reload-co-jp.github.io` に向ける
+2. リポジトリの Settings → Pages：Source を「GitHub Actions」、Custom domain に `la.reload.co.jp` を設定し、DNS 確認後に「Enforce HTTPS」を有効にする
