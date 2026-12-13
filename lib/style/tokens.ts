@@ -10,9 +10,9 @@ export const tokens = {
     muted: "#5c5f6b",
     subtle: "#8d90a0",
     border: "#e3e4ee",
-    /** 主色（紺） */
-    accent: "#000066",
-    accentSoft: "#ecedf8",
+    /** 主色（えんじ） */
+    accent: "#a22041",
+    accentSoft: "#f8eaed",
     /** グラデーションの両端 */
     cyan: "#5cadca",
     pink: "#f14ba2",
