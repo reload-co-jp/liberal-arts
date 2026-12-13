@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0043",
+  "slug": "legal-interpretation",
+  "title": "法解釈",
+  "description": "法解釈とは、法の条文の意味を明らかにし、具体的な事案に当てはめられる形にすること。文理解釈・目的論的解釈などの方法を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ほうかいしゃく",
+  "english": "legal interpretation",
+  "disciplines": ["dsc_0016"],
+  "level": 3,
+  "definition": "法の条文が具体的な事案において何を意味するのかを明らかにすること。条文の言葉の通常の意味に従う文理解釈、法の目的から意味を考える目的論的解釈などの方法がある。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0034", "res_0033"],
+  "related": []
+}

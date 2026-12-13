@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0041",
+  "slug": "rule-of-law",
+  "title": "法の支配",
+  "description": "法の支配とは、統治者を含むすべての人が法に従い、権力の行使が法によって制限されるべきだという原理。法治主義との違いを解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ほうのしはい",
+  "english": "rule of law",
+  "disciplines": ["dsc_0016", "dsc_0015"],
+  "level": 2,
+  "definition": "国王や政府などの統治者も含め、すべての人が法に従わなければならず、権力は恣意的にではなく、公開された一般的な法にもとづいて行使されなければならないという原理。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0033"],
+  "related": []
+}

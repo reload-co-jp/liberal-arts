@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0049",
+  "slug": "copernicus-de-revolutionibus",
+  "kind": "book",
+  "source": "primary",
+  "title": "De revolutionibus orbium coelestium",
+  "authors": ["Nicolaus Copernicus"],
+  "year": 1543,
+  "publisher": "Johannes Petreius",
+  "translations": [
+    {
+      "title": "天体の回転について",
+      "translators": ["矢島祐利"],
+      "publisher": "岩波書店（岩波文庫）",
+      "year": 1953
+    }
+  ],
+  "note": "太陽を中心に地球などの惑星が回るとする体系を数学的に示した。邦訳は第1巻の訳。",
+  "status": "published"
+}

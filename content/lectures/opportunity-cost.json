@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0007",
+  "slug": "opportunity-cost",
+  "title": "機会費用：選ぶことは諦めること",
+  "description": "経済学の最も基本的な考え方である機会費用と埋没費用を、日常の選択を例に学ぶ入門講義。費用を「諦めたもの」で測る視点を身につける。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0006"],
+  "level": 1,
+  "abilities": ["modeling", "abstraction"],
+  "objectives": [
+    "日常や仕事の選択を、目に見える支出だけでなく、諦めたものまで含めて比較できるようになるため。",
+    "経済学がどのような視点で人々の行動を説明するのかを知るため。"
+  ],
+  "outcomes": [
+    "機会費用を、具体的な選択の場面で計算・説明できる。",
+    "埋没費用を判断に含めるべきでない理由を説明できる。",
+    "インセンティブの変化によって行動が変わる例を挙げられる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0018", "dic_0019", "dic_0020"],
+  "exercises": ["exr_0012"],
+  "resources": ["res_0017"],
+  "related": [
+    {
+      "id": "lec_0011",
+      "kind": "application",
+      "note": "経済学のモデルの例"
+    }
+  ]
+}

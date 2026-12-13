@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0004",
+  "slug": "correlation-and-causation",
+  "title": "相関と因果：一緒に動くことと、原因であること",
+  "description": "データに見られる相関から因果関係を結論するときの落とし穴（交絡・逆因果・偶然）と、因果を確かめるための比較の設計を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0003", "dsc_0007", "dsc_0006"],
+  "level": 2,
+  "abilities": ["critical", "modeling"],
+  "objectives": [
+    "「データが示している」という主張を、鵜呑みにも全否定もせずに検討できるようになるため。",
+    "原因を知りたいときに、どのような比較が必要かを自分で考えられるようになるため。"
+  ],
+  "outcomes": [
+    "相関から因果を結論できない理由を、交絡・逆因果・偶然の三つの観点から説明できる。",
+    "具体的な主張について、考えられる交絡因子を挙げられる。",
+    "無作為化が因果の推定に役立つ理由と、その限界を説明できる。"
+  ],
+  "prerequisites": ["lec_0002"],
+  "terms": ["dic_0009", "dic_0010", "dic_0011", "dic_0012", "dic_0013"],
+  "exercises": ["exr_0007", "exr_0008", "exr_0010"],
+  "resources": ["res_0008", "res_0009", "res_0011", "res_0010"],
+  "related": [
+    {
+      "id": "lec_0001",
+      "kind": "background",
+      "note": "因果の推論は帰納の一種"
+    }
+  ]
+}

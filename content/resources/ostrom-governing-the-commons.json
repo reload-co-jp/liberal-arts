@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0027",
+  "slug": "ostrom-governing-the-commons",
+  "kind": "book",
+  "source": "primary",
+  "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+  "authors": ["Elinor Ostrom"],
+  "year": 1990,
+  "publisher": "Cambridge University Press",
+  "translations": [
+    {
+      "title": "コモンズのガバナンス：人びとの協働と制度の進化",
+      "translators": ["原田禎夫", "齋藤暖生", "嶋田大作"],
+      "publisher": "晃洋書房",
+      "year": 2022
+    }
+  ],
+  "note": "スイスの牧草地や日本の入会地などの事例から、利用者自身による共有資源の管理が長期間成功する条件を論じた。",
+  "status": "published"
+}

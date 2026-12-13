@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0045",
+  "slug": "akutagawa-yabu-no-naka",
+  "kind": "article",
+  "source": "primary",
+  "title": "藪の中",
+  "authors": ["芥川龍之介"],
+  "year": 1922,
+  "journal": "『新潮』1922年1月号",
+  "note": "一つの事件について、関係者たちの食い違う証言だけを並べ、真相を示さずに終わる短編小説。『今昔物語集』の説話を素材とする。",
+  "status": "published"
+}

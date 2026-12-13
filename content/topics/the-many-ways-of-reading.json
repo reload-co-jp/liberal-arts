@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/topics.schema.json",
+  "id": "top_0006",
+  "slug": "the-many-ways-of-reading",
+  "title": "読むことの多様性：作品・史料・条文・聖典",
+  "description": "小説・史料・法の条文・聖典は、それぞれの分野でどのように「読まれ」てきたのか。書き手の意図、言葉の意味、読み手の立場をめぐる問いを、分野を越えて比べる。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0021", "dsc_0005", "dsc_0016", "dsc_0022", "dsc_0020"],
+  "level": 4,
+  "abilities": ["analogy", "abstraction", "critical", "context"],
+  "questions": [
+    "テキストの意味は、書き手の意図・言葉そのもの・読み手のどれによって決まるのか。",
+    "「正しい読み」と「誤った読み」を区別する基準はあるのか。",
+    "読む目的が違えば、同じテキストの読み方も変わるのか。"
+  ],
+  "lectures": ["lec_0022", "lec_0006", "lec_0017", "lec_0023", "lec_0021"],
+  "terms": ["dic_0056", "dic_0055", "dic_0016", "dic_0043", "dic_0054"],
+  "exercises": ["exr_0026", "exr_0011", "exr_0032"],
+  "resources": ["res_0044", "res_0034", "res_0013"],
+  "related": [
+    {
+      "id": "crs_0006",
+      "kind": "see-also"
+    },
+    {
+      "id": "top_0005",
+      "kind": "see-also",
+      "note": "痕跡から過去を読む"
+    }
+  ]
+}

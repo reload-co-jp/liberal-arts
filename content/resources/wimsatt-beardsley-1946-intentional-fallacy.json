@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0044",
+  "slug": "wimsatt-beardsley-1946-intentional-fallacy",
+  "kind": "article",
+  "source": "primary",
+  "title": "The Intentional Fallacy",
+  "authors": ["W. K. Wimsatt", "Monroe C. Beardsley"],
+  "year": 1946,
+  "journal": "The Sewanee Review, 54(3), 468–488",
+  "note": "作品の意味や価値を判断する基準として作者の意図を用いることを「意図の誤謬」として批判した論文。",
+  "status": "published"
+}

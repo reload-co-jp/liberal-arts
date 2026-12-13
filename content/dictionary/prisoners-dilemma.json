@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0034",
+  "slug": "prisoners-dilemma",
+  "title": "囚人のジレンマ",
+  "description": "囚人のジレンマとは、二人がともに協力すれば互いに得をするのに、それぞれが自分の利益を考えると裏切りを選んでしまうゲーム。繰り返しの効果も解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "しゅうじんのじれんま",
+  "english": "prisoner's dilemma",
+  "disciplines": ["dsc_0006", "dsc_0013"],
+  "level": 2,
+  "definition": "二人のプレイヤーがそれぞれ協力か裏切りかを選ぶゲームで、相手の選択にかかわらず裏切るほうが自分は得をするが、両者が裏切ると、両者が協力した場合より両者とも損をする状況。",
+  "similar": [],
+  "opposite": [],
+  "broader": ["dic_0033"],
+  "narrower": [],
+  "resources": ["res_0028"],
+  "related": []
+}

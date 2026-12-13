@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0053",
+  "slug": "monmonier-how-to-lie-with-maps",
+  "kind": "book",
+  "source": "secondary",
+  "title": "How to Lie with Maps",
+  "authors": ["Mark Monmonier"],
+  "year": 1991,
+  "publisher": "University of Chicago Press",
+  "translations": [
+    {
+      "title": "地図は嘘つきである",
+      "translators": ["渡辺潤"],
+      "publisher": "晶文社",
+      "year": 1995
+    }
+  ],
+  "note": "地図は必然的に現実を単純化しゆがめること、その性質が意図的・無意識的にどのように利用されるかを、多くの例で示した。",
+  "status": "published"
+}

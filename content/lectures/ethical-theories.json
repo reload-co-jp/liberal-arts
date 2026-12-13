@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0012",
+  "slug": "ethical-theories",
+  "title": "倫理学の三つの考え方：結果・義務・人柄",
+  "description": "「何をすべきか」を考えるための代表的な三つの倫理学理論（帰結主義・義務論・徳倫理）を、トロッコ問題などの思考実験を通して比較する講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0011"],
+  "level": 2,
+  "abilities": ["critical", "abstraction", "explanation"],
+  "objectives": [
+    "道徳的な判断の根拠を言葉にし、異なる意見の人と議論できるようになるため。",
+    "医療・技術・環境などの問題を考えるための基本的な枠組みを知るため。"
+  ],
+  "outcomes": [
+    "帰結主義・義務論・徳倫理の基本的な考え方を説明できる。",
+    "具体的な道徳的問題について、三つの立場からの判断と根拠を示せる。",
+    "思考実験が倫理学でどのような役割を果たすかを説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0028", "dic_0029", "dic_0030"],
+  "exercises": ["exr_0018", "exr_0019"],
+  "resources": ["res_0021", "res_0022", "res_0023"],
+  "related": []
+}

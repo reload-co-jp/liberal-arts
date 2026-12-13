@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0019",
+  "slug": "box-1976-science-and-statistics",
+  "kind": "article",
+  "source": "primary",
+  "title": "Science and Statistics",
+  "authors": ["George E. P. Box"],
+  "year": 1976,
+  "journal": "Journal of the American Statistical Association, 71(356), 791–799",
+  "doi": "10.1080/01621459.1976.10480949",
+  "note": "「すべてのモデルは間違っている」という趣旨の考え方を示した論文。モデルの単純化の価値と、重要な誤りに注意を向けることを論じる。",
+  "status": "published"
+}

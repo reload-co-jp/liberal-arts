@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0031",
+  "slug": "wason-1960-hypotheses",
+  "kind": "article",
+  "source": "primary",
+  "title": "On the Failure to Eliminate Hypotheses in a Conceptual Task",
+  "authors": ["Peter C. Wason"],
+  "year": 1960,
+  "journal": "Quarterly Journal of Experimental Psychology, 12(3), 129–140",
+  "doi": "10.1080/17470216008416717",
+  "note": "「2-4-6課題」を用いて、人が自分の仮説を確かめる事例ばかりを試し、反証を試みにくいことを示した実験研究。",
+  "status": "published"
+}

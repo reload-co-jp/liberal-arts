@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0014",
+  "slug": "fallacy",
+  "title": "誤謬",
+  "description": "誤謬とは、一見もっともらしいが論理的に正しくない推論のこと。形式的誤謬と非形式的誤謬の区別と代表例を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ごびゅう",
+  "english": "fallacy",
+  "disciplines": ["dsc_0001", "dsc_0004"],
+  "level": 1,
+  "definition": "一見すると正しく見えるが、前提が結論を適切に支えていない推論。推論の形式の誤りによる形式的誤謬と、内容や文脈の誤りによる非形式的誤謬に大別される。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": ["dic_0015"],
+  "resources": ["res_0014", "res_0005"],
+  "related": [{ "id": "dic_0003", "kind": "contrast" }]
+}

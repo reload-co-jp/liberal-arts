@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/exercises.schema.json",
+  "id": "exr_0030",
+  "slug": "half-life-calculation",
+  "title": "半減期から年代を求める",
+  "description": "炭素14の半減期を使って、遺物の年代を求める穴埋め問題。指数関数的な減少と放射年代測定の原理の理解を確認する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0019", "dsc_0002"],
+  "level": 2,
+  "abilities": ["modeling", "abstraction"],
+  "measures": "application",
+  "purpose": "半減期の考え方を使って、残っている放射性同位体の割合から経過時間を計算できるかを確認する。",
+  "premises": [
+    "炭素14の半減期は5,730年とする。",
+    "答えは半角または全角の数字で書く。年数は計算した値をそのまま書く。"
+  ],
+  "gradingVersion": 1,
+  "task": {
+    "format": "fill",
+    "blanks": [
+      {
+        "id": "A",
+        "accept": ["25", "25%", "25％"]
+      },
+      {
+        "id": "B",
+        "accept": ["3", "3回"]
+      },
+      {
+        "id": "C",
+        "accept": ["17190", "17,190", "17190年", "17,190年"]
+      }
+    ]
+  },
+  "resources": [],
+  "related": []
+}

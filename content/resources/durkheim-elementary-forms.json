@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0046",
+  "slug": "durkheim-elementary-forms",
+  "kind": "book",
+  "source": "primary",
+  "title": "Les formes élémentaires de la vie religieuse",
+  "authors": ["Émile Durkheim"],
+  "year": 1912,
+  "publisher": "Félix Alcan",
+  "translations": [
+    {
+      "title": "宗教生活の基本形態",
+      "translators": ["山﨑亮"],
+      "publisher": "筑摩書房（ちくま学芸文庫）",
+      "year": 2014
+    }
+  ],
+  "note": "宗教を、聖なるものに関わる信念と実践の体系であり、それを共有する人々を一つの共同体に結びつけるものとして定義した。",
+  "status": "published"
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0006",
+  "slug": "source-criticism",
+  "title": "史料批判：過去をどのように知るのか",
+  "description": "直接観察できない過去について、残された史料からどのように確かな知識を組み立てるのか。史料批判の考え方を具体例で学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0005"],
+  "level": 2,
+  "abilities": ["context", "critical"],
+  "objectives": [
+    "歴史の叙述が、どのような証拠と推論にもとづいて成り立っているのかを理解するため。",
+    "ニュースや証言など、現代の情報を評価する際にも使える問いの立て方を身につけるため。"
+  ],
+  "outcomes": [
+    "一次史料と二次史料の違いを、例を挙げて説明できる。",
+    "外的批判と内的批判の違いを説明できる。",
+    "具体的な史料について、信頼性を検討するための問いを立てられる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0016", "dic_0017"],
+  "exercises": ["exr_0011"],
+  "resources": ["res_0013", "res_0012"],
+  "related": [
+    {
+      "id": "lec_0002",
+      "kind": "see-also",
+      "note": "残された史料の偏りは、標本の偏りと同じ構造をもつ"
+    }
+  ]
+}

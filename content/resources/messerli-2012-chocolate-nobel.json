@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0010",
+  "slug": "messerli-2012-chocolate-nobel",
+  "status": "published",
+  "kind": "article",
+  "source": "primary",
+  "title": "Chocolate Consumption, Cognitive Function, and Nobel Laureates",
+  "authors": ["Franz H. Messerli"],
+  "year": 2012,
+  "journal": "New England Journal of Medicine, 367(16), 1562–1564",
+  "doi": "10.1056/NEJMon1211064",
+  "note": "国別のチョコレート消費量とノーベル賞受賞者数の相関を示した短報。国単位の相関から個人についての因果を語ることの危うさを考える題材として広く引用される。"
+}

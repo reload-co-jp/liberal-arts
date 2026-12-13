@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0030",
+  "slug": "virtue-ethics",
+  "title": "徳倫理",
+  "description": "徳倫理とは、個々の行為の規則よりも、正直さや思いやりなど行為者の人柄（徳）に注目する倫理学の立場。アリストテレスに由来する考え方を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "とくりんり",
+  "english": "virtue ethics",
+  "disciplines": ["dsc_0011"],
+  "level": 2,
+  "definition": "「どう行為すべきか」よりも「どのような人であるべきか」を問い、正直さ・勇気・思いやりなどの優れた人柄（徳）をもつ人が行うような行為を善い行為とみなす倫理学の立場。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": [],
+  "related": []
+}

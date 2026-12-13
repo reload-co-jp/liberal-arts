@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0036",
+  "slug": "heuristic",
+  "title": "ヒューリスティック",
+  "description": "ヒューリスティックとは、手間をかけずにおおよその答えを得るための経験的な判断の近道。代表性・利用可能性などの例と、系統的な誤り（バイアス）を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ひゅーりすてぃっく",
+  "english": "heuristic",
+  "disciplines": ["dsc_0014"],
+  "level": 2,
+  "definition": "厳密な計算や網羅的な検討をせずに、手がかりを使ってすばやく判断するための経験的な方法。多くの場合は役に立つが、特定の状況では系統的な誤り（バイアス）を生む。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": ["dic_0038", "dic_0037"],
+  "resources": ["res_0029", "res_0030"],
+  "related": []
+}

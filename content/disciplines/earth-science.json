@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0019",
+  "slug": "earth-science",
+  "title": "地球科学",
+  "description": "地球の内部構造・地殻の変動・大気と海洋・地球の歴史を研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "natural",
+  "order": 18,
+  "overview": "地球科学は、地質学・地球物理学・気象学・海洋学などを含む。地層や岩石から過去の地球環境を読み解き、プレートテクトニクスによって地震・火山・大陸の分布を統一的に説明する。数十億年に及ぶ時間を扱う点に特徴がある。",
+  "related": [
+    {
+      "id": "dsc_0008",
+      "kind": "background"
+    },
+    {
+      "id": "dsc_0018",
+      "kind": "see-also",
+      "note": "岩石や年代測定には化学の知識を用いる"
+    },
+    {
+      "id": "dsc_0009",
+      "kind": "see-also",
+      "note": "化石は生物の進化の記録でもある"
+    }
+  ]
+}

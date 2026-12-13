@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0008",
+  "slug": "physics",
+  "title": "物理学",
+  "description": "物質とエネルギー、運動と力などの基本的なしくみを、数学的なモデルと実験によって研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "natural",
+  "order": 8,
+  "overview": "物理学は、自然現象を少数の基本法則と数学的なモデルで説明することを目指す。理想化（摩擦のない面、質点など）によって本質的な要素だけを取り出し、実験と観測によってモデルの予測を確かめる。その方法は、他の自然科学や経済学など多くの分野のモデルの手本となってきた。",
+  "related": [
+    {
+      "id": "dsc_0002",
+      "kind": "background",
+      "note": "数学を記述の言語とする"
+    }
+  ]
+}

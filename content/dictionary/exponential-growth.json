@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0025",
+  "slug": "exponential-growth",
+  "title": "指数関数的成長",
+  "description": "指数関数的成長とは、一定の時間ごとに一定の倍率で増えていく成長。倍加時間や72の法則、直観とのずれを具体例で解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "しすうかんすうてきせいちょう",
+  "english": "exponential growth",
+  "disciplines": ["dsc_0002"],
+  "level": 1,
+  "definition": "量が一定の時間ごとに一定の割合（倍率）で増えていくこと。増える量そのものが現在の量に比例するため、初めはゆっくりでも、やがて爆発的に大きくなる。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0016"],
+  "related": []
+}

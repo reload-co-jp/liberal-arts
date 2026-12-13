@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0035",
+  "slug": "tragedy-of-the-commons",
+  "title": "共有地の悲劇",
+  "description": "共有地の悲劇とは、誰もが自由に使える資源が、各人の合理的な利用の結果として枯渇してしまう現象。ハーディンの議論とオストロムの反論を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "きょうゆうちのひげき",
+  "english": "tragedy of the commons",
+  "disciplines": ["dsc_0013", "dsc_0006"],
+  "level": 2,
+  "definition": "誰もが自由に利用できる共有資源について、各利用者が自分の利益のために利用を増やした結果、資源が過剰に消費され、全員が損をする現象。",
+  "similar": [],
+  "opposite": [],
+  "broader": ["dic_0033"],
+  "narrower": [],
+  "resources": ["res_0026", "res_0027"],
+  "related": []
+}

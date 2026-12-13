@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0012",
+  "slug": "carr-what-is-history",
+  "status": "published",
+  "kind": "book",
+  "source": "secondary",
+  "title": "What Is History?",
+  "authors": ["Edward Hallett Carr"],
+  "year": 1961,
+  "publisher": "Macmillan",
+  "translations": [
+    {
+      "title": "歴史とは何か",
+      "translators": ["清水幾太郎"],
+      "publisher": "岩波書店（岩波新書）",
+      "year": 1962
+    }
+  ],
+  "note": "歴史的事実は歴史家の選択と解釈を経て成立するという観点から、歴史学の方法を論じた講演集。"
+}

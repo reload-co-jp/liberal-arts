@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0009",
+  "slug": "correlation",
+  "title": "相関",
+  "description": "相関とは、二つの変数の一方が変化すると他方も一定の傾向で変化する関係。相関係数の意味と、因果関係との違いを解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "そうかん",
+  "english": "correlation",
+  "disciplines": ["dsc_0003"],
+  "level": 1,
+  "definition": "二つの変数のあいだで、一方の値が大きいときに他方の値も大きい（または小さい）傾向が見られる関係。それだけでは一方が他方の原因であることを意味しない。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0008", "res_0010"],
+  "related": [
+    { "id": "dic_0010", "kind": "contrast", "note": "相関は因果を含意しない" }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "../../schemas/courses.schema.json",
+  "id": "crs_0006",
+  "slug": "expression-and-interpretation",
+  "title": "表現と解釈：芸術・文学・宗教",
+  "description": "芸術作品、物語、宗教的な慣習を題材に、人間の表現がどのように成り立ち、どのように解釈されるのかを学ぶコース。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "level": 2,
+  "abilities": ["abstraction", "critical", "context", "explanation"],
+  "audience": "美学・文学・宗教学を初めて学ぶ人。美術館や読書、地域の行事などに関心のある人。",
+  "outcomes": [
+    "芸術の定義についての複数の理論を比較し、具体的な作品に当てはめられる。",
+    "物語の語り手と視点に注意して作品を読み、根拠を示して解釈を述べられる。",
+    "身近な宗教的慣習の意味を、信仰の真偽を問わずに説明できる。"
+  ],
+  "sections": [
+    {
+      "title": "1. 芸術を問う",
+      "description": "何が芸術を芸術にしているのかを考える。",
+      "items": [
+        {
+          "ref": "lec_0021"
+        },
+        {
+          "ref": "exr_0031"
+        }
+      ]
+    },
+    {
+      "title": "2. 物語を読む",
+      "description": "誰がどの立場から語っているかに注目して読む。",
+      "items": [
+        {
+          "ref": "lec_0022"
+        },
+        {
+          "ref": "exr_0032"
+        }
+      ]
+    },
+    {
+      "title": "3. 宗教を理解する",
+      "description": "信じることの意味を、社会との関係から捉える。",
+      "items": [
+        {
+          "ref": "lec_0023"
+        },
+        {
+          "ref": "exr_0033"
+        },
+        {
+          "ref": "top_0006",
+          "note": "解釈という観点から分野を横断する"
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "crs_0005",
+      "kind": "see-also"
+    }
+  ]
+}

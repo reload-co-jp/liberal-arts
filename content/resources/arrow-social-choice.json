@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0032",
+  "slug": "arrow-social-choice",
+  "kind": "book",
+  "source": "primary",
+  "title": "Social Choice and Individual Values",
+  "authors": ["Kenneth J. Arrow"],
+  "year": 1951,
+  "publisher": "John Wiley & Sons",
+  "translations": [
+    {
+      "title": "社会的選択と個人的評価",
+      "translators": ["長名寛明"],
+      "publisher": "勁草書房"
+    }
+  ],
+  "note": "個人の選好を集団の選好にまとめる方法について、一定の条件をすべて満たすものは存在しないことを示した（アローの不可能性定理）。",
+  "status": "published"
+}

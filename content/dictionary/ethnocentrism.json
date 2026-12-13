@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0045",
+  "slug": "ethnocentrism",
+  "title": "自文化中心主義",
+  "description": "自文化中心主義（エスノセントリズム）とは、自分の属する文化の価値観や基準を絶対視し、それによって他の文化を評価・判断する傾向。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "じぶんかちゅうしんしゅぎ",
+  "english": "ethnocentrism",
+  "disciplines": ["dsc_0017", "dsc_0013"],
+  "level": 1,
+  "definition": "自分が属する集団や文化の価値観・習慣を当然の基準とし、それに照らして他の集団や文化を劣ったもの、奇妙なものとして評価する傾向。",
+  "similar": [],
+  "opposite": ["dic_0044"],
+  "broader": [],
+  "narrower": [],
+  "resources": [],
+  "related": []
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0050",
+  "slug": "kuhn-copernican-revolution",
+  "kind": "book",
+  "source": "secondary",
+  "title": "The Copernican Revolution",
+  "authors": ["Thomas S. Kuhn"],
+  "year": 1957,
+  "publisher": "Harvard University Press",
+  "translations": [
+    {
+      "title": "コペルニクス革命",
+      "translators": ["常石敬一"],
+      "publisher": "講談社（講談社学術文庫）",
+      "year": 1989
+    }
+  ],
+  "note": "天動説から地動説への移行を、天文学だけでなく思想・宗教・社会の変化と結びつけて描いた科学史の古典。",
+  "status": "published"
+}

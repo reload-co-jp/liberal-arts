@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0018",
+  "slug": "understanding-other-cultures",
+  "title": "異文化を理解する：文化相対主義とフィールドワーク",
+  "description": "他の社会の慣習をどうすれば内側から理解できるのか。参与観察・贈与・文化相対主義を手がかりに、文化人類学のものの見方と、その限界を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0017"],
+  "level": 2,
+  "abilities": ["context", "analogy", "critical"],
+  "objectives": [
+    "自分の文化の「当たり前」を相対化し、異なる価値観をもつ人々を理解する手がかりを得るため。",
+    "文化の違いをめぐる議論で、理解することと評価することを区別できるようになるため。"
+  ],
+  "outcomes": [
+    "自文化中心主義と文化相対主義の違いを、例を挙げて説明できる。",
+    "参与観察の方法と、その強みと課題を説明できる。",
+    "文化相対主義の、研究方法としての意義と、倫理的な主張としての限界を説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0044", "dic_0045", "dic_0046"],
+  "exercises": ["exr_0027"],
+  "resources": ["res_0035", "res_0036"],
+  "related": []
+}

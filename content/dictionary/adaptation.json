@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0022",
+  "slug": "adaptation",
+  "title": "適応",
+  "description": "生物学における適応とは、自然選択の結果として生じた、特定の環境で生存や繁殖に役立つ形質。日常語との違いや注意点を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "てきおう",
+  "english": "adaptation",
+  "disciplines": ["dsc_0009"],
+  "level": 2,
+  "definition": "自然選択によって形づくられ、その生物が置かれた環境で生存や繁殖に役立っている形質。また、そのような形質が形成される過程を指すこともある。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0015"],
+  "related": [
+    {
+      "id": "dic_0021",
+      "kind": "background"
+    }
+  ]
+}

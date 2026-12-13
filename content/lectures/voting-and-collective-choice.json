@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0016",
+  "slug": "voting-and-collective-choice",
+  "title": "多数決は民意を表すか：投票と集団の意思決定",
+  "description": "一人ひとりの意見を集団の決定にまとめる方法は一つではない。投票のパラドックスとアローの不可能性定理を手がかりに、投票方法の性質を比べる講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0015", "dsc_0002"],
+  "level": 3,
+  "abilities": ["modeling", "abstraction", "critical"],
+  "objectives": [
+    "選挙や会議の結果が、意見そのものだけでなく決め方によっても左右されることを理解するため。",
+    "「民意」という言葉を使う主張を、批判的に検討できるようになるため。"
+  ],
+  "outcomes": [
+    "投票のパラドックスを、具体的な例で説明できる。",
+    "相対多数決・決選投票・ボルダ方式などの投票方法で、結果が異なりうることを示せる。",
+    "アローの不可能性定理が何を主張しているかを、正確に説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0039", "dic_0040"],
+  "exercises": ["exr_0024", "exr_0025"],
+  "resources": ["res_0032"],
+  "related": [
+    {
+      "id": "lec_0014",
+      "kind": "see-also",
+      "note": "個人の合理性と集団の決定のずれ"
+    }
+  ]
+}

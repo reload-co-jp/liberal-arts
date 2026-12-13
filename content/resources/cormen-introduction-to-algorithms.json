@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0018",
+  "slug": "cormen-introduction-to-algorithms",
+  "kind": "book",
+  "source": "secondary",
+  "title": "Introduction to Algorithms",
+  "authors": ["Thomas H. Cormen", "Charles E. Leiserson", "Ronald L. Rivest"],
+  "year": 1990,
+  "publisher": "MIT Press",
+  "translations": [
+    {
+      "title": "アルゴリズムイントロダクション",
+      "translators": [
+        "浅野哲夫",
+        "岩野和生",
+        "梅尾博司",
+        "山下雅史",
+        "和田幸一"
+      ],
+      "publisher": "近代科学社"
+    }
+  ],
+  "note": "アルゴリズムの設計と計算量の解析を扱う代表的な教科書。第2版以降は Clifford Stein を加えた4名の共著。",
+  "status": "published"
+}

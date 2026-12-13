@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0005",
+  "slug": "fallacies",
+  "title": "誤謬：もっともらしい誤った推論を見抜く",
+  "description": "形式的誤謬と非形式的誤謬の代表例を取り上げ、なぜ前提が結論を支えていないのかを説明できるようになることを目指す講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0001", "dsc_0004"],
+  "level": 2,
+  "abilities": ["critical", "abstraction"],
+  "objectives": [
+    "議論や広告・報道に含まれる論理の飛躍に気づけるようになるため。",
+    "相手の議論を、レッテル貼りではなく根拠を示して批判できるようになるため。"
+  ],
+  "outcomes": [
+    "形式的誤謬と非形式的誤謬の違いを説明できる。",
+    "後件肯定の誤謬を、反例を挙げて説明できる。",
+    "代表的な非形式的誤謬を具体的な議論の中から見つけ、何が不足しているかを説明できる。"
+  ],
+  "prerequisites": ["lec_0001"],
+  "terms": ["dic_0014", "dic_0015", "dic_0003"],
+  "exercises": ["exr_0009", "exr_0002"],
+  "resources": ["res_0005", "res_0014"],
+  "related": [
+    {
+      "id": "lec_0004",
+      "kind": "see-also",
+      "note": "前後即因果の誤謬は相関と因果の混同の一種"
+    }
+  ]
+}

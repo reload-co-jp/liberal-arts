@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0057",
+  "slug": "sacred-and-profane",
+  "title": "聖と俗",
+  "description": "聖と俗とは、日常から切り離されて特別に扱われる「聖なるもの」と、日常的な「俗なるもの」の区別。デュルケームの宗教論を中心に解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "せいとぞく",
+  "english": "the sacred and the profane",
+  "disciplines": ["dsc_0022", "dsc_0013"],
+  "level": 2,
+  "definition": "日常から切り離され、禁止や畏れによって特別に扱われる領域（聖）と、日常的な生活の領域（俗）との区別。社会学者デュルケームは、この区別を宗教の本質的な特徴とみなした。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0046"],
+  "related": []
+}

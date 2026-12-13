@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0051",
+  "slug": "plate-tectonics",
+  "title": "プレートテクトニクス",
+  "description": "プレートテクトニクスとは、地球の表面が十数枚の硬いプレートに分かれて動いているとする理論。大陸移動説からの歴史と、地震・火山の説明を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ぷれーとてくとにくす",
+  "english": "plate tectonics",
+  "disciplines": ["dsc_0019"],
+  "level": 2,
+  "definition": "地球の表面は十数枚の硬い岩盤（プレート）に分かれており、それらが年に数センチメートルの速さで互いに動くことによって、地震・火山・山脈の形成・大陸の移動などが起こるとする理論。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0039"],
+  "related": []
+}

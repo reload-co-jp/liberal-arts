@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0029",
+  "slug": "tversky-kahneman-1974-heuristics",
+  "kind": "article",
+  "source": "primary",
+  "title": "Judgment under Uncertainty: Heuristics and Biases",
+  "authors": ["Amos Tversky", "Daniel Kahneman"],
+  "year": 1974,
+  "journal": "Science, 185(4157), 1124–1131",
+  "doi": "10.1126/science.185.4157.1124",
+  "note": "代表性・利用可能性・アンカリングと調整という三つのヒューリスティックと、それが生む系統的な誤りを示した論文。",
+  "status": "published"
+}

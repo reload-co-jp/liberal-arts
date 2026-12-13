@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0022",
+  "slug": "religious-studies",
+  "title": "宗教学",
+  "description": "世界のさまざまな宗教を、特定の信仰の立場によらず、比較・歴史・社会・心理の観点から研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "humanities",
+  "order": 21,
+  "overview": "宗教学は、宗教の教えが正しいかどうかを判定するのではなく、宗教が人々の生活や社会の中でどのような役割を果たし、どのように変化してきたかを研究する。19世紀後半に、諸宗教を比較する学問として成立し、社会学・人類学・心理学・歴史学の方法を用いる。",
+  "related": [
+    {
+      "id": "dsc_0017",
+      "kind": "see-also",
+      "note": "儀礼や信仰の調査で方法を共有する"
+    },
+    {
+      "id": "dsc_0013",
+      "kind": "see-also"
+    }
+  ]
+}

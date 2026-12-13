@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0028",
+  "slug": "consequentialism",
+  "title": "帰結主義",
+  "description": "帰結主義とは、行為の正しさをその行為がもたらす結果の善し悪しによって判断する倫理学の立場。功利主義を代表例として解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "きけつしゅぎ",
+  "english": "consequentialism",
+  "disciplines": ["dsc_0011"],
+  "level": 2,
+  "definition": "行為や規則の正しさを、それがもたらす結果（帰結）の善さだけによって評価する倫理学の立場。代表的なものに、関係者全員の幸福の総和を最大にする行為を正しいとする功利主義がある。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0021"],
+  "related": [
+    {
+      "id": "dic_0029",
+      "kind": "contrast"
+    },
+    {
+      "id": "dic_0030",
+      "kind": "contrast"
+    }
+  ]
+}

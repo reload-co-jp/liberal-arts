@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/exercises.schema.json",
+  "id": "exr_0014",
+  "slug": "binary-search-steps",
+  "title": "二分探索の手間を見積もる",
+  "description": "並んだデータから目的の値を探すとき、二分探索で必要な確認の回数を見積もる穴埋め問題。計算量の増え方の感覚をつかむ。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0010", "dsc_0002"],
+  "level": 2,
+  "abilities": ["abstraction", "modeling"],
+  "measures": "application",
+  "purpose": "二分探索の手間が、データの数に対してどのように増えるかを具体的な数で見積もれるかを確認する。",
+  "premises": [
+    "「確認」とは、範囲の真ん中のデータを一つ見て、目的の値と比べることを指す。",
+    "答えは半角または全角の数字で書く。"
+  ],
+  "gradingVersion": 1,
+  "task": {
+    "format": "fill",
+    "blanks": [
+      {
+        "id": "A",
+        "accept": ["10", "10回"],
+        "hint": "2を何回かけると1,000を超えるか"
+      },
+      {
+        "id": "B",
+        "accept": ["20", "20回"],
+        "hint": "2の10乗はおよそ1,000"
+      },
+      {
+        "id": "C",
+        "accept": ["1", "1回"]
+      }
+    ]
+  },
+  "resources": ["res_0018"],
+  "related": []
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/exercises.schema.json",
+  "id": "exr_0029",
+  "slug": "reading-the-strata",
+  "title": "地層から出来事の順序を読む",
+  "description": "地層・断層・マグマの貫入が描かれた崖の説明から、最も古い出来事と最も新しい出来事を推論する選択問題。地層を読む原理の理解を確認する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0019"],
+  "level": 2,
+  "abilities": ["abstraction", "context"],
+  "measures": "application",
+  "purpose": "地層累重の法則や「切った・切られた」の関係を使って、出来事の前後関係を推論できるかを確認する。",
+  "premises": ["地層は逆転していないものとする。"],
+  "gradingVersion": 1,
+  "task": {
+    "format": "choice",
+    "multiple": false,
+    "choices": [
+      {
+        "id": "a",
+        "text": "P層の堆積 → Q層の堆積 → マグマの貫入 → R層の堆積 → 断層",
+        "feedback": "マグマはR層も貫いているので、R層が堆積した後に貫入したと考えられる。"
+      },
+      {
+        "id": "b",
+        "text": "P層の堆積 → Q層の堆積 → R層の堆積 → マグマの貫入 → 断層 → S層の堆積",
+        "feedback": "正解。下の層ほど古く（地層累重の法則）、他のものを切っているものほど新しい（切った・切られたの関係）。断層はマグマの岩体も切っているのでマグマより新しく、S層は断層に切られていないので断層より新しい。"
+      },
+      {
+        "id": "c",
+        "text": "P層の堆積 → Q層の堆積 → R層の堆積 → 断層 → マグマの貫入 → S層の堆積",
+        "feedback": "断層がマグマの岩体をずらしているので、断層のほうがマグマより新しい。"
+      },
+      {
+        "id": "d",
+        "text": "S層の堆積 → R層の堆積 → Q層の堆積 → P層の堆積 → マグマの貫入 → 断層",
+        "feedback": "地層は下から順に積もるので、下にあるP層が最も古い。"
+      }
+    ],
+    "answer": ["b"]
+  },
+  "resources": [],
+  "related": []
+}

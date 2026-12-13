@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0049",
+  "slug": "uniformitarianism",
+  "title": "斉一説",
+  "description": "斉一説とは、現在観察できる自然の作用が、過去にも同じように働いて地形や地層を形づくってきたとする地質学の考え方。天変地異説との対比で解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "せいいつせつ",
+  "english": "uniformitarianism",
+  "disciplines": ["dsc_0019", "dsc_0007"],
+  "level": 2,
+  "definition": "現在観察できる侵食・堆積・火山活動などの自然の作用が、過去にも同じ法則と、おおむね同じ速さで働き、長い時間をかけて地形や地層を形づくってきたとする地質学の考え方。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0038"],
+  "related": [
+    {
+      "id": "dic_0006",
+      "kind": "see-also",
+      "note": "自然の斉一性の仮定"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0011",
+  "slug": "snow-1855-cholera",
+  "status": "published",
+  "kind": "book",
+  "source": "primary",
+  "title": "On the Mode of Communication of Cholera",
+  "authors": ["John Snow"],
+  "year": 1855,
+  "publisher": "John Churchill",
+  "note": "第2版（1855年）。ロンドンのコレラ流行について、給水会社の違いによる死亡率の比較など、飲料水による感染を示す証拠を検討した。疫学の古典。"
+}

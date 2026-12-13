@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0008",
+  "slug": "pearl-mackenzie-book-of-why",
+  "status": "published",
+  "kind": "book",
+  "source": "secondary",
+  "title": "The Book of Why: The New Science of Cause and Effect",
+  "authors": ["Judea Pearl", "Dana Mackenzie"],
+  "year": 2018,
+  "publisher": "Basic Books",
+  "translations": [
+    {
+      "title": "因果推論の科学：「なぜ？」の問いにどう答えるか",
+      "translators": ["夏目大"],
+      "publisher": "文藝春秋",
+      "year": 2022
+    }
+  ],
+  "note": "相関と因果の区別、交絡、介入と反事実を一般向けに解説する。因果ダイアグラムによる考え方の入門。"
+}

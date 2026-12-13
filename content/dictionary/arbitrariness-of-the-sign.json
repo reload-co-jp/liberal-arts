@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0031",
+  "slug": "arbitrariness-of-the-sign",
+  "title": "言語記号の恣意性",
+  "description": "言語記号の恣意性とは、語の音と意味の結びつきに必然的な理由がないこと。ソシュールの議論と、オノマトペなどの例外を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "げんごきごうのしいせい",
+  "english": "arbitrariness of the sign",
+  "disciplines": ["dsc_0012"],
+  "level": 2,
+  "definition": "語の音の形（シニフィアン）と、それが表す意味（シニフィエ）との結びつきには自然な必然性がなく、それぞれの言語の慣習によって決まっているという性質。ソシュールが言語の基本原理として示した。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0024"],
+  "related": []
+}

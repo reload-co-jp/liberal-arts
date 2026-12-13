@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0019",
+  "slug": "incentive",
+  "title": "インセンティブ",
+  "description": "インセンティブとは、人の行動を特定の方向へ促す誘因のこと。金銭的・非金銭的な誘因の例と、意図しない結果を招く場合を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "いんせんてぃぶ",
+  "english": "incentive",
+  "disciplines": ["dsc_0006"],
+  "level": 1,
+  "definition": "人々がある行動をとるように、またはとらないように促す要因。報酬や罰金などの金銭的なものだけでなく、評判・規範・楽しさなどの非金銭的なものも含む。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0017"],
+  "related": []
+}

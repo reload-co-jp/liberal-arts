@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/topics.schema.json",
+  "id": "top_0004",
+  "slug": "why-cooperate",
+  "title": "人はなぜ協力するのか：倫理・社会・進化・心理",
+  "description": "自分の利益だけを考えれば裏切るほうが得な場面でも、人はしばしば協力する。その理由を、倫理学・社会学・経済学・生物学・心理学の視点から比べる。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0011", "dsc_0013", "dsc_0006", "dsc_0009", "dsc_0014"],
+  "level": 4,
+  "abilities": ["analogy", "abstraction", "critical", "context"],
+  "questions": [
+    "自分の利益に反してまで協力することは、合理的なのか、それとも道徳的な義務なのか。",
+    "協力は、ルールや罰によって生まれるのか、信頼や規範によって生まれるのか。",
+    "「協力的な性質」は、自然選択によって説明できるのか。"
+  ],
+  "lectures": ["lec_0014", "lec_0012", "lec_0008", "lec_0015"],
+  "terms": ["dic_0033", "dic_0034", "dic_0035", "dic_0029", "dic_0021"],
+  "exercises": ["exr_0021", "exr_0022", "exr_0016"],
+  "resources": ["res_0028", "res_0027", "res_0022", "res_0020"],
+  "related": [
+    {
+      "id": "crs_0004",
+      "kind": "see-also"
+    },
+    {
+      "id": "top_0003",
+      "kind": "see-also",
+      "note": "自然選択と市場の比較"
+    }
+  ]
+}

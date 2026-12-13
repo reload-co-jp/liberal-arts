@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/exercises.schema.json",
+  "id": "exr_0015",
+  "slug": "doubling-time",
+  "title": "倍加時間を見積もる",
+  "description": "指数関数的に増える量について、倍加時間と72の法則を使って将来の値を見積もる穴埋め問題。倍々で増えることの直観を確かめる。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0002"],
+  "level": 2,
+  "abilities": ["abstraction", "modeling"],
+  "measures": "application",
+  "purpose": "指数関数的な成長の性質（倍加時間・72の法則）を、具体的な数の見積もりに使えるかを確認する。",
+  "premises": [
+    "答えは半角または全角の数字で書く。",
+    "72の法則による近似値で答えてよい。"
+  ],
+  "gradingVersion": 1,
+  "task": {
+    "format": "fill",
+    "blanks": [
+      {
+        "id": "A",
+        "accept": ["29", "29日目", "29日"]
+      },
+      {
+        "id": "B",
+        "accept": ["12", "12年", "約12", "約12年"]
+      },
+      {
+        "id": "C",
+        "accept": ["36", "36年", "約36", "約36年"],
+        "hint": "2倍を何回繰り返すと8倍になるか"
+      }
+    ]
+  },
+  "resources": [],
+  "related": []
+}

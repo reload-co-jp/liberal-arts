@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/exercises.schema.json",
+  "id": "exr_0012",
+  "slug": "opportunity-cost-of-a-concert",
+  "title": "機会費用を求める",
+  "description": "無料の招待券でライブに行く場合の機会費用を求める選択問題。目に見える支出と、諦めた選択肢の価値を区別できるかを確認する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0006"],
+  "level": 1,
+  "abilities": ["modeling"],
+  "measures": "application",
+  "purpose": "実際の支出がない選択についても、諦めた選択肢の価値から費用を考えられるかを確認する。",
+  "premises": [
+    "機会費用は、諦めた選択肢のうち最も価値の高いもの一つの価値とする。",
+    "交通費など、問題文にない費用は考えない。"
+  ],
+  "gradingVersion": 1,
+  "task": {
+    "format": "choice",
+    "multiple": false,
+    "choices": [
+      {
+        "id": "a",
+        "text": "0円",
+        "feedback": "招待券が無料でも、ライブに行くことで諦めるものがある。実際の支出だけを費用と考えている。"
+      },
+      {
+        "id": "b",
+        "text": "3,000円",
+        "feedback": "正解。諦めた選択肢のうち最も価値が高いのはアルバイト（3,000円）である。"
+      },
+      {
+        "id": "c",
+        "text": "5,000円",
+        "feedback": "諦めた選択肢の価値を合計している。アルバイトと昼寝を同時にすることはできないので、機会費用は最も価値の高い一つだけで測る。"
+      },
+      {
+        "id": "d",
+        "text": "8,000円",
+        "feedback": "ライブ自体から得られる満足（便益）を費用と混同している。"
+      }
+    ],
+    "answer": ["b"]
+  },
+  "resources": ["res_0017"],
+  "related": []
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0015",
+  "slug": "affirming-the-consequent",
+  "title": "後件肯定の誤謬",
+  "description": "後件肯定の誤謬とは、「AならばB」と「B」から「A」を導く誤った推論。妥当な推論である前件肯定との違いを例で解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "こうけんこうていのごびゅう",
+  "english": "affirming the consequent",
+  "disciplines": ["dsc_0001"],
+  "level": 2,
+  "definition": "「AならばB」と「Bである」という前提から「Aである」と結論する推論形式。前提がすべて真でも結論が偽になりうるため、妥当ではない。",
+  "similar": [],
+  "opposite": [],
+  "broader": ["dic_0014"],
+  "narrower": [],
+  "resources": ["res_0005"],
+  "related": [{ "id": "dic_0003", "kind": "background" }]
+}

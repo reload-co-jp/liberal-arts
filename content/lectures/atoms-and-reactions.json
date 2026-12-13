@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0019",
+  "slug": "atoms-and-reactions",
+  "title": "原子と化学反応：物質は変わっても消えない",
+  "description": "物質が燃えたりさびたりするとき、何が起きているのか。質量保存の法則の発見と原子論の成立をたどり、化学が近代科学になった過程を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0018", "dsc_0007"],
+  "level": 1,
+  "abilities": ["abstraction", "context", "explanation"],
+  "objectives": [
+    "身の回りの物質の変化を、原子の組み替えとして理解するため。",
+    "目に見えない存在を仮定する理論が、どのようにして支持を得ていくのかを知るため。"
+  ],
+  "outcomes": [
+    "質量保存の法則を、燃焼やさびの例を使って説明できる。",
+    "フロギストン説から酸素説への転換の理由を説明できる。",
+    "原子論が、質量保存の法則などの規則性をどのように説明するかを説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0047", "dic_0048"],
+  "exercises": ["exr_0028"],
+  "resources": ["res_0037"],
+  "related": []
+}

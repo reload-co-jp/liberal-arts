@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0066",
+  "slug": "first-law-of-geography",
+  "title": "地理学の第一法則",
+  "description": "地理学の第一法則とは、「すべてのものは他のすべてのものと関係しているが、近いものほど強く関係している」という経験則。空間的な分析の基本となる考え方を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ちりがくのだいいちほうそく",
+  "english": "first law of geography",
+  "disciplines": ["dsc_0025", "dsc_0003"],
+  "level": 2,
+  "definition": "「すべてのものは他のすべてのものと関係しているが、近いものほど遠いものより強く関係している」という経験則。地理学者トブラーが1970年に述べた一文に由来する。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0052"],
+  "related": []
+}

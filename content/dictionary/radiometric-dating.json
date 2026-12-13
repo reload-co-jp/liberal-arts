@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0050",
+  "slug": "radiometric-dating",
+  "title": "放射年代測定",
+  "description": "放射年代測定とは、放射性同位体が一定の割合で崩壊することを利用して、岩石や化石、遺物の年代を推定する方法。炭素14法などの例を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ほうしゃねんだいそくてい",
+  "english": "radiometric dating",
+  "disciplines": ["dsc_0019", "dsc_0018", "dsc_0008"],
+  "level": 2,
+  "definition": "放射性同位体が、半減期と呼ばれる一定の時間ごとに半分ずつ別の原子に変わる性質を利用し、試料に残る放射性同位体と生成物の量から、試料ができてからの経過時間を推定する方法。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": [],
+  "related": [
+    {
+      "id": "dic_0025",
+      "kind": "see-also",
+      "note": "指数関数的な減少"
+    }
+  ]
+}

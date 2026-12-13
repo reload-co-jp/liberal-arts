@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0037",
+  "slug": "confirmation-bias",
+  "title": "確証バイアス",
+  "description": "確証バイアスとは、自分の考えを支持する情報ばかりを集め、反する情報を軽視・無視する傾向。2-4-6課題などの実験と対処法を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "かくしょうばいあす",
+  "english": "confirmation bias",
+  "disciplines": ["dsc_0014"],
+  "level": 2,
+  "definition": "すでにもっている信念や仮説を支持する情報を探し、重視し、記憶しやすく、反する情報を探さなかったり軽視したりする傾向。",
+  "similar": [],
+  "opposite": [],
+  "broader": ["dic_0036"],
+  "narrower": [],
+  "resources": ["res_0031", "res_0030"],
+  "related": [
+    {
+      "id": "dic_0008",
+      "kind": "see-also"
+    }
+  ]
+}

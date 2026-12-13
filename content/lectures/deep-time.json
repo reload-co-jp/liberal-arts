@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0020",
+  "slug": "deep-time",
+  "title": "深い時間：地層と岩石から地球の歴史を読む",
+  "description": "地球の46億年の歴史は、どのようにして明らかになったのか。地層の読み方、斉一説、放射年代測定、プレートテクトニクスを通して、地球科学の推論を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0019", "dsc_0018", "dsc_0007"],
+  "level": 2,
+  "abilities": ["context", "abstraction", "modeling"],
+  "objectives": [
+    "人間の時間感覚を大きく超える時間の長さを、具体的に捉えられるようになるため。",
+    "直接観察できない過去について、どのように確かな推論を組み立てるのかを学ぶため。"
+  ],
+  "outcomes": [
+    "地層の重なり方から、出来事の前後関係を推論できる。",
+    "斉一説の考え方と、その前提を説明できる。",
+    "放射年代測定の原理を、半減期を使って説明できる。",
+    "大陸移動説がプレートテクトニクスとして受け入れられるまでの経緯を説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0049", "dic_0050", "dic_0051"],
+  "exercises": ["exr_0029", "exr_0030"],
+  "resources": ["res_0038", "res_0039", "res_0040"],
+  "related": [
+    {
+      "id": "lec_0006",
+      "kind": "see-also",
+      "note": "痕跡から過去を推論する"
+    }
+  ]
+}

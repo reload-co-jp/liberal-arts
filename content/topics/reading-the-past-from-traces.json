@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schemas/topics.schema.json",
+  "id": "top_0005",
+  "slug": "reading-the-past-from-traces",
+  "title": "痕跡から過去を読む：地層・史料・化石・遺伝子",
+  "description": "誰も直接見ていない過去を、私たちはどのようにして知るのか。地球科学・歴史学・生物学・化学は、それぞれ残された痕跡からどのように過去を推論しているかを比べる。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0019", "dsc_0005", "dsc_0009", "dsc_0018", "dsc_0007"],
+  "level": 4,
+  "abilities": ["context", "analogy", "abstraction", "critical"],
+  "questions": [
+    "直接観察できない過去について、どこまで確かなことが言えるのか。",
+    "痕跡が残る過程の偏りは、過去の理解をどのようにゆがめるのか。",
+    "「過去にも現在と同じ法則が成り立っていた」という前提は、どのように正当化されるのか。"
+  ],
+  "lectures": ["lec_0020", "lec_0006", "lec_0019", "lec_0008"],
+  "terms": ["dic_0049", "dic_0050", "dic_0016", "dic_0017", "dic_0006"],
+  "exercises": ["exr_0029", "exr_0030", "exr_0011"],
+  "resources": ["res_0038", "res_0040", "res_0013"],
+  "related": [
+    {
+      "id": "top_0001",
+      "kind": "see-also",
+      "note": "自然の斉一性の仮定"
+    },
+    {
+      "id": "top_0002",
+      "kind": "see-also",
+      "note": "一度きりの出来事の原因"
+    }
+  ]
+}

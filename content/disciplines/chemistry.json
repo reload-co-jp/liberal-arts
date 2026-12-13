@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0018",
+  "slug": "chemistry",
+  "title": "化学",
+  "description": "物質の構造・性質と、物質どうしが反応して別の物質に変わるしくみを研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "natural",
+  "order": 17,
+  "overview": "化学は、物質を原子や分子のレベルで捉え、その組み合わせと反応を研究する。18世紀末の質量保存の法則の確立と、19世紀初めの原子論によって近代的な科学として成立した。物理学と生物学をつなぐ位置にあり、医薬・材料・環境など応用の範囲も広い。",
+  "related": [
+    {
+      "id": "dsc_0008",
+      "kind": "background",
+      "note": "原子の構造と化学結合は物理学で説明される"
+    },
+    {
+      "id": "dsc_0009",
+      "kind": "see-also"
+    }
+  ]
+}

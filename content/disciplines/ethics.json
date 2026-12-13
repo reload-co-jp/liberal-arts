@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0011",
+  "slug": "ethics",
+  "title": "倫理学",
+  "description": "何が善いことか、どう行為すべきかを、理由と論証によって検討する哲学の一部門。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "humanities",
+  "parent": "dsc_0004",
+  "order": 2,
+  "overview": "倫理学は、行為の正しさや人生の善さについての判断を、その根拠にまでさかのぼって検討する。行為の結果に注目する帰結主義、義務や規則に注目する義務論、人柄に注目する徳倫理などの理論があり、医療・環境・情報技術などの具体的な問題を扱う応用倫理学も含む。",
+  "related": [
+    {
+      "id": "dsc_0013",
+      "kind": "see-also",
+      "note": "規範が実際にどう機能しているかは社会学が扱う"
+    }
+  ]
+}

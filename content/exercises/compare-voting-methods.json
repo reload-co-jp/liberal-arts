@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/exercises.schema.json",
+  "id": "exr_0024",
+  "slug": "compare-voting-methods",
+  "title": "投票方法で結果が変わることを確かめる",
+  "description": "同じ有権者の好みから、相対多数決・決選投票・ボルダ方式で選ばれる選択肢を求める穴埋め問題。投票方法による結果の違いを体験する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0015", "dsc_0002"],
+  "level": 2,
+  "abilities": ["modeling", "abstraction"],
+  "measures": "application",
+  "purpose": "投票方法の手順を正しく適用し、同じ好みの分布から異なる結果が導かれうることを確かめられるかを確認する。",
+  "premises": [
+    "ボルダ方式では、1位に2点、2位に1点、3位に0点を与えて合計する。",
+    "決選投票では、1回目で過半数を得た選択肢がなければ、1位の票の上位二つで決選投票を行う。",
+    "答えは「海」「山」「街」のいずれかで書く。"
+  ],
+  "gradingVersion": 1,
+  "task": {
+    "format": "fill",
+    "blanks": [
+      {
+        "id": "A",
+        "accept": ["海"]
+      },
+      {
+        "id": "B",
+        "accept": ["街"]
+      },
+      {
+        "id": "C",
+        "accept": ["山"]
+      }
+    ]
+  },
+  "resources": ["res_0032"],
+  "related": []
+}

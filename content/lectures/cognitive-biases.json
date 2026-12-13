@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0015",
+  "slug": "cognitive-biases",
+  "title": "認知バイアス：直観の近道とその落とし穴",
+  "description": "人間の判断はなぜ系統的に誤るのか。ヒューリスティック、確証バイアス、アンカリングなどを代表的な実験とともに学び、判断を改善する方法を考える講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0014", "dsc_0006"],
+  "level": 2,
+  "abilities": ["critical", "explanation"],
+  "objectives": [
+    "自分自身の判断の癖を知り、重要な場面での判断を改善できるようになるため。",
+    "他人の主張や広告・報道に含まれる、判断をゆがめるしかけに気づけるようになるため。"
+  ],
+  "outcomes": [
+    "速い直観的な思考と遅い熟慮的な思考の違いを説明できる。",
+    "利用可能性・アンカリング・確証バイアスを、具体例を挙げて説明できる。",
+    "認知バイアスを減らすための工夫を、具体的な場面に当てはめて提案できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0036", "dic_0037", "dic_0038"],
+  "exercises": ["exr_0023"],
+  "resources": ["res_0029", "res_0030", "res_0031"],
+  "related": [
+    {
+      "id": "lec_0005",
+      "kind": "see-also",
+      "note": "推論の形式の誤りと、判断の傾向による誤り"
+    }
+  ]
+}

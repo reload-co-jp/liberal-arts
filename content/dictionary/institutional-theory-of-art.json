@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0054",
+  "slug": "institutional-theory-of-art",
+  "title": "芸術の制度論",
+  "description": "芸術の制度論とは、ある物が芸術作品であるかどうかは、物の性質ではなく、芸術界という社会的な制度の中での位置づけによって決まるという考え方。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "げいじゅつのせいどろん",
+  "english": "institutional theory of art",
+  "disciplines": ["dsc_0020"],
+  "level": 3,
+  "definition": "ある物を芸術作品にしているのは、美しさや表現などの性質ではなく、作家・美術館・批評家などからなる芸術界という制度の中で、鑑賞の対象として位置づけられていることだとする考え方。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0042"],
+  "related": []
+}

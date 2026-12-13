@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0023",
+  "slug": "foot-1967-double-effect",
+  "kind": "article",
+  "source": "primary",
+  "title": "The Problem of Abortion and the Doctrine of the Double Effect",
+  "authors": ["Philippa Foot"],
+  "year": 1967,
+  "journal": "Oxford Review, 5, 5–15",
+  "note": "路面電車の運転手が進路を選ぶ例を導入した論文。のちにトムソンがこれを「トロッコ問題」として発展させた。",
+  "status": "published"
+}

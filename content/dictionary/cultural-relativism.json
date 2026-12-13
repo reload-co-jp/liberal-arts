@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0044",
+  "slug": "cultural-relativism",
+  "title": "文化相対主義",
+  "description": "文化相対主義とは、ある文化の慣習や価値観を、自分の文化の基準ではなく、その文化の文脈の中で理解しようとする態度。その意義と限界を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ぶんかそうたいしゅぎ",
+  "english": "cultural relativism",
+  "disciplines": ["dsc_0017"],
+  "level": 2,
+  "definition": "異なる文化の慣習や価値観を、自分の文化の基準で優劣をつけて判断するのではなく、その文化の歴史・環境・社会の仕組みの中で理解しようとする態度や考え方。",
+  "similar": [],
+  "opposite": ["dic_0045"],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0035"],
+  "related": [
+    {
+      "id": "dic_0046",
+      "kind": "see-also",
+      "note": "異文化を内側から理解するための方法"
+    }
+  ]
+}

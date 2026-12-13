@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0059",
+  "slug": "sensitivity-and-specificity",
+  "title": "感度と特異度",
+  "description": "感度と特異度とは、検査の性能を表す二つの指標。病気の人を陽性と判定する割合（感度）と、病気でない人を陰性と判定する割合（特異度）を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "かんどととくいど",
+  "english": "sensitivity and specificity",
+  "disciplines": ["dsc_0023", "dsc_0003"],
+  "level": 2,
+  "definition": "感度は、実際に病気である人のうち検査で陽性と判定される人の割合。特異度は、実際に病気でない人のうち検査で陰性と判定される人の割合。両者で検査の性能を表す。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0048"],
+  "related": [
+    {
+      "id": "dic_0060",
+      "kind": "see-also"
+    }
+  ]
+}

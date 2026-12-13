@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0036",
+  "slug": "mauss-the-gift",
+  "kind": "article",
+  "source": "primary",
+  "title": "Essai sur le don",
+  "authors": ["Marcel Mauss"],
+  "year": 1925,
+  "journal": "L'Année sociologique, nouvelle série, 1",
+  "translations": [
+    {
+      "title": "贈与論",
+      "translators": ["吉田禎吾", "江川純一"],
+      "publisher": "筑摩書房（ちくま学芸文庫）",
+      "year": 2009
+    }
+  ],
+  "note": "贈り物には「与える・受け取る・お返しをする」義務がともなうことを、さまざまな社会の事例から論じた。",
+  "status": "published"
+}

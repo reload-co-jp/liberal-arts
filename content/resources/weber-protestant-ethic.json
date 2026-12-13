@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0047",
+  "slug": "weber-protestant-ethic",
+  "kind": "article",
+  "source": "primary",
+  "title": "Die protestantische Ethik und der Geist des Kapitalismus",
+  "authors": ["Max Weber"],
+  "year": 1905,
+  "journal": "Archiv für Sozialwissenschaft und Sozialpolitik, 20–21",
+  "translations": [
+    {
+      "title": "プロテスタンティズムの倫理と資本主義の精神",
+      "translators": ["大塚久雄"],
+      "publisher": "岩波書店（岩波文庫）",
+      "year": 1989
+    }
+  ],
+  "note": "1904〜1905年に雑誌に発表され、1920年に改訂版が刊行された。宗教的な倫理が、意図せずして近代資本主義の精神の形成に影響したと論じた。",
+  "status": "published"
+}

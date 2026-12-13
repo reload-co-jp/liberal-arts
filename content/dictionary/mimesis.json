@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0052",
+  "slug": "mimesis",
+  "title": "ミメーシス",
+  "description": "ミメーシス（模倣）とは、芸術は現実を写し取るものだという考え方。プラトンとアリストテレスの評価の違いと、その後の芸術観への影響を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "みめーしす",
+  "english": "mimesis",
+  "disciplines": ["dsc_0020"],
+  "level": 2,
+  "definition": "古代ギリシアに由来する、芸術の本質を現実の事物や人間の行為の模倣（再現）に見る考え方。西洋の芸術観の中で長く基本的な位置を占めた。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": [],
+  "related": [
+    {
+      "id": "dic_0054",
+      "kind": "contrast"
+    }
+  ]
+}

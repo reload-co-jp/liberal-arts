@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0043",
+  "slug": "booth-rhetoric-of-fiction",
+  "kind": "book",
+  "source": "primary",
+  "title": "The Rhetoric of Fiction",
+  "authors": ["Wayne C. Booth"],
+  "year": 1961,
+  "publisher": "University of Chicago Press",
+  "translations": [
+    {
+      "title": "フィクションの修辞学",
+      "translators": ["米本弘一", "服部典之", "渡辺克昭"],
+      "publisher": "水声社",
+      "year": 1991
+    }
+  ],
+  "note": "小説の語りの技法を分析し、「信頼できない語り手」「内包された作者」などの概念を提示した。",
+  "status": "published"
+}

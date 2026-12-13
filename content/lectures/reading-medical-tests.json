@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0024",
+  "slug": "reading-medical-tests",
+  "title": "検査結果を読む：確率で考える医療",
+  "description": "検査で陽性と出たら、本当に病気なのか。感度と特異度、基準率、ベイズの定理、プラセボ効果を通して、医療の証拠を確率で読む考え方を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0023", "dsc_0003", "dsc_0014"],
+  "level": 3,
+  "abilities": ["critical", "modeling", "explanation"],
+  "objectives": [
+    "健康診断の結果や、医療・健康についての報道を、正しく理解して判断できるようになるため。",
+    "確率の直観が誤りやすい場面を知り、正しく推論する方法を身につけるため。"
+  ],
+  "outcomes": [
+    "感度と特異度の意味を説明できる。",
+    "有病率・感度・偽陽性率から、陽性の人が実際に病気である確率を計算できる。",
+    "臨床試験でプラセボ群と二重盲検法が必要な理由を説明できる。"
+  ],
+  "prerequisites": ["lec_0004"],
+  "terms": ["dic_0059", "dic_0060", "dic_0061", "dic_0062"],
+  "exercises": ["exr_0034", "exr_0035"],
+  "resources": ["res_0048"],
+  "related": []
+}

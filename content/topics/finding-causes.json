@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/topics.schema.json",
+  "id": "top_0002",
+  "slug": "finding-causes",
+  "title": "原因を突き止める：因果をめぐる分野横断",
+  "description": "「なぜそれが起きたのか」に答えるために、統計学・経済学・歴史学・科学哲学はそれぞれどのような比較と証拠を用いてきたか。因果を軸に分野をつなぐ。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0003", "dsc_0006", "dsc_0005", "dsc_0007", "dsc_0001"],
+  "level": 4,
+  "abilities": ["abstraction", "analogy", "modeling", "critical"],
+  "questions": [
+    "一度しか起きない出来事について、「原因」を語ることはできるのか。",
+    "実験ができない分野は、どのようにして実験の代わりとなる比較を手に入れているのか。",
+    "「原因」の意味は、分野によって同じなのか、違うのか。"
+  ],
+  "lectures": ["lec_0004", "lec_0006", "lec_0005"],
+  "terms": ["dic_0010", "dic_0011", "dic_0013", "dic_0016"],
+  "exercises": ["exr_0010", "exr_0011"],
+  "resources": ["res_0008", "res_0009", "res_0011", "res_0012"],
+  "related": [
+    {
+      "id": "top_0001",
+      "kind": "see-also",
+      "note": "因果の推論は帰納の一種"
+    },
+    {
+      "id": "crs_0002",
+      "kind": "see-also"
+    }
+  ]
+}

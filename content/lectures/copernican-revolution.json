@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0025",
+  "slug": "copernican-revolution",
+  "title": "天動説から地動説へ：理論はどのように選ばれるか",
+  "description": "地動説は、なぜすぐには受け入れられなかったのか。コペルニクスからケプラー、ガリレオ、ニュートンまでをたどり、科学の理論が選ばれる過程を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0024", "dsc_0007"],
+  "level": 2,
+  "abilities": ["context", "critical", "abstraction"],
+  "objectives": [
+    "「正しい理論」が、なぜ、どのようにして受け入れられていくのかを、具体的な歴史から理解するため。",
+    "過去の人々の判断を、現在の知識からではなく、当時の証拠から評価する視点を身につけるため。"
+  ],
+  "outcomes": [
+    "天動説と地動説が、それぞれ当時の観測をどのように説明したかを説明できる。",
+    "地動説がすぐに受け入れられなかった理由を、当時の証拠にもとづいて説明できる。",
+    "地動説の受け入れに寄与した観測や理論を挙げ、その役割を説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0063", "dic_0064"],
+  "exercises": ["exr_0036"],
+  "resources": ["res_0049", "res_0050", "res_0051"],
+  "related": [
+    {
+      "id": "lec_0019",
+      "kind": "see-also",
+      "note": "フロギストン説から酸素説への転換"
+    }
+  ]
+}

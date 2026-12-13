@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0038",
+  "slug": "anchoring",
+  "title": "アンカリング",
+  "description": "アンカリングとは、最初に示された数値などの情報（アンカー）に、その後の判断が引きずられる傾向。代表的な実験と日常の例を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "あんかりんぐ",
+  "english": "anchoring",
+  "disciplines": ["dsc_0014", "dsc_0006"],
+  "level": 2,
+  "definition": "数値を推定するときに、最初に示された値（アンカー）を出発点として調整するが、その調整が不十分なために、推定値がアンカーの方向にかたよる傾向。",
+  "similar": [],
+  "opposite": [],
+  "broader": ["dic_0036"],
+  "narrower": [],
+  "resources": ["res_0029"],
+  "related": []
+}

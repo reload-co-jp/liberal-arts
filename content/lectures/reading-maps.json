@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0026",
+  "slug": "reading-maps",
+  "title": "地図を読む：場所と空間の科学",
+  "description": "地図はなぜ必ずゆがむのか。近い場所どうしはなぜ似るのか。地図投影法、地理学の第一法則、地図の表現のしかたを通して、空間的な見方を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0025", "dsc_0002"],
+  "level": 2,
+  "abilities": ["modeling", "critical", "abstraction"],
+  "objectives": [
+    "ニュースや資料で見る地図を、ゆがみや表現の工夫に注意して読めるようになるため。",
+    "「どこで起きているか」という空間的な観点から、社会や自然の現象を考えられるようになるため。"
+  ],
+  "outcomes": [
+    "球面を平面に写すと必ずゆがみが生じることを説明し、主な投影法の特徴を挙げられる。",
+    "地理学の第一法則の内容と、それが空間的な分析に与える影響を説明できる。",
+    "同じデータでも、地図の区切り方や表現の仕方によって印象が変わることを、例を挙げて説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0065", "dic_0066"],
+  "exercises": ["exr_0037"],
+  "resources": ["res_0052", "res_0053", "res_0011"],
+  "related": []
+}

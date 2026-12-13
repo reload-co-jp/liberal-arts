@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0016",
+  "slug": "source-criticism",
+  "title": "史料批判",
+  "description": "史料批判とは、史料が本物か、内容がどこまで信頼できるかを検討する歴史学の基本的な方法。外的批判と内的批判を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "しりょうひはん",
+  "english": "source criticism",
+  "disciplines": ["dsc_0005"],
+  "level": 2,
+  "definition": "史料を証拠として用いる前に、その史料が本物か（外的批判）、記された内容がどこまで信頼できるか（内的批判）を検討する歴史学の方法。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0013", "res_0012"],
+  "related": [{ "id": "dic_0017", "kind": "see-also" }]
+}

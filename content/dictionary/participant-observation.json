@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0046",
+  "slug": "participant-observation",
+  "title": "参与観察",
+  "description": "参与観察とは、調査者が調査対象の社会に長期間滞在し、人々の生活に参加しながら観察する調査方法。マリノフスキの調査を例に解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "さんよかんさつ",
+  "english": "participant observation",
+  "disciplines": ["dsc_0017", "dsc_0013"],
+  "level": 2,
+  "definition": "調査者が、調査対象となる社会や集団に入り込み、現地の言葉を学び、人々の日常生活に参加しながら、その行動や意味づけを観察・記録する調査方法。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0035"],
+  "related": []
+}
