@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0007",
+  "slug": "philosophy-of-science",
+  "title": "科学哲学",
+  "description": "科学的知識の正当化・方法・概念を哲学的に検討する、哲学の一部門。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "humanities",
+  "parent": "dsc_0004",
+  "order": 1,
+  "overview": "科学哲学は、「科学的な説明とは何か」「観察から理論はどのように支持されるのか」「科学と疑似科学を分けるものは何か」といった問いを扱う。論理学・統計学・各個別科学と密接に関わる分野横断的な領域である。",
+  "related": [
+    {
+      "id": "dsc_0001",
+      "kind": "see-also"
+    },
+    {
+      "id": "dsc_0003",
+      "kind": "see-also"
+    }
+  ]
+}

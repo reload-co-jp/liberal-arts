@@ -1,24 +1,30 @@
-import { Footer, Header, Main, Title } from "@/components/elements/layout"
-import "./reset.css"
+import type { Metadata, Viewport } from "next"
+import type { ReactNode } from "react"
+import { GlobalStyle } from "@/components/layout/global-style"
+import { SiteFooter, SiteHeader } from "@/components/layout/site"
+import { site } from "@/lib/site"
 
-export const metadata = {
-  title: "Page title",
-  description: "Page description",
+export const metadata: Metadata = {
+  metadataBase: new URL(`${site.url}/`),
+  title: { default: site.name, template: `%s｜${site.name}` },
+  description: site.description,
+  openGraph: { siteName: site.name, locale: site.locale, type: "website" },
 }
 
-const RootLayout = ({ children }: { children: React.ReactNode }) => {
-  return (
-    <html lang="ja">
-      <body>
-        <Header>
-          <Title>Page title</Title>
-        </Header>
-        <Main>{children}</Main>
-        <Footer>
-          <p>&copy; My organization</p>
-        </Footer>
-      </body>
-    </html>
-  )
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#fbfaf7",
 }
+
+const RootLayout = ({ children }: { children: ReactNode }) => (
+  <html lang="ja">
+    <body>
+      <GlobalStyle />
+      <SiteHeader />
+      <main id="main">{children}</main>
+      <SiteFooter />
+    </body>
+  </html>
+)
 export default RootLayout

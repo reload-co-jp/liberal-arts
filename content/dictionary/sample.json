@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0004",
+  "slug": "sample",
+  "title": "標本",
+  "description": "統計学における標本とは、母集団について知るために実際に観測・調査する一部分。抽出方法と偏りの問題を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ひょうほん",
+  "english": "sample",
+  "disciplines": ["dsc_0003"],
+  "level": 1,
+  "definition": "母集団の性質を推測するために、母集団から取り出して実際に観測・調査する一部分の集まり。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0006"],
+  "related": [
+    {
+      "id": "dic_0005",
+      "kind": "see-also"
+    }
+  ]
+}

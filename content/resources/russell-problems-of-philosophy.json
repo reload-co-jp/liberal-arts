@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0003",
+  "slug": "russell-problems-of-philosophy",
+  "status": "published",
+  "kind": "book",
+  "source": "primary",
+  "title": "The Problems of Philosophy",
+  "authors": ["Bertrand Russell"],
+  "year": 1912,
+  "publisher": "Williams and Norgate",
+  "translations": [
+    {
+      "title": "哲学入門",
+      "translators": ["高村夏輝"],
+      "publisher": "筑摩書房（ちくま学芸文庫）",
+      "year": 2005
+    }
+  ],
+  "note": "第6章「帰納について」に、毎日餌をもらっていたニワトリの例がある。"
+}

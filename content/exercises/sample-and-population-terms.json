@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/exercises.schema.json",
+  "id": "exr_0003",
+  "slug": "sample-and-population-terms",
+  "title": "母集団と標本を特定する",
+  "description": "具体的な調査の説明文から、母集団・標本・推測したい値を特定する穴埋め問題。統計的推測の基本用語の理解を確認する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0003"],
+  "level": 1,
+  "abilities": ["abstraction"],
+  "measures": "knowledge",
+  "purpose": "具体的な状況の中から、母集団・標本という抽象的な役割を見つけ出せるかを確認する。",
+  "premises": [],
+  "gradingVersion": 1,
+  "task": {
+    "format": "fill",
+    "blanks": [
+      {
+        "id": "A",
+        "accept": ["母集団"],
+        "hint": "漢字3文字"
+      },
+      {
+        "id": "B",
+        "accept": ["標本", "サンプル"],
+        "hint": "漢字2文字"
+      },
+      {
+        "id": "C",
+        "accept": [
+          "無作為抽出",
+          "無作為",
+          "ランダムサンプリング",
+          "ランダム抽出",
+          "無作為抽出法"
+        ]
+      }
+    ]
+  },
+  "resources": [],
+  "related": []
+}

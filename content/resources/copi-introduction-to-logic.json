@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0005",
+  "slug": "copi-introduction-to-logic",
+  "status": "published",
+  "kind": "book",
+  "source": "secondary",
+  "title": "Introduction to Logic",
+  "authors": ["Irving M. Copi"],
+  "year": 1953,
+  "publisher": "Macmillan",
+  "note": "演繹・帰納・妥当性・健全性を扱う代表的な教科書。後の版は Carl Cohen らとの共著。"
+}

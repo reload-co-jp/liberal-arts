@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0001",
+  "slug": "deduction-and-induction",
+  "title": "演繹と帰納：確かな推論と確からしい推論",
+  "description": "推論の二つの基本型である演繹と帰納の違いを、妥当性・帰納の強さという評価の観点から、具体例を通して学ぶ入門講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0001"],
+  "level": 1,
+  "abilities": ["abstraction", "critical"],
+  "objectives": [
+    "日常や学問で行われている推論を、その「確かさ」の種類によって区別できるようになるため。",
+    "議論の弱点を見つけるための基本的な道具を手に入れるため。"
+  ],
+  "outcomes": [
+    "演繹と帰納の違いを、例を挙げて説明できる。",
+    "推論の妥当性と、前提・結論の真偽とを区別できる。",
+    "帰納的推論の強さに影響する要因を挙げられる。"
+  ],
+  "prerequisites": [],
+  "terms": [],
+  "exercises": ["exr_0001", "exr_0002"],
+  "resources": ["res_0005"],
+  "related": [
+    {
+      "id": "lec_0002",
+      "kind": "application",
+      "note": "統計的推測は帰納の代表的な応用"
+    }
+  ]
+}

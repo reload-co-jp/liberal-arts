@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0001",
+  "slug": "logic",
+  "title": "論理学",
+  "description": "推論の正しさを、内容ではなく形式に注目して研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "mathematical",
+  "order": 1,
+  "overview": "論理学は、前提から結論を導く推論がどのような条件で正しいといえるのかを研究する。古代ギリシアのアリストテレスに始まり、19世紀末以降は記号を用いた数理論理学として数学・哲学・情報科学の基盤となった。",
+  "related": [
+    {
+      "id": "dsc_0004",
+      "kind": "background",
+      "note": "論理学は哲学の一部門として発展した"
+    },
+    {
+      "id": "dsc_0002",
+      "kind": "see-also"
+    }
+  ]
+}

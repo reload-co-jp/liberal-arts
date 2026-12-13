@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0002",
+  "slug": "induction",
+  "title": "帰納",
+  "description": "帰納とは、個別の観察から一般的な結論や未観察の事例について推論すること。演繹との違いと限界を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "きのう",
+  "english": "induction",
+  "disciplines": ["dsc_0001", "dsc_0007"],
+  "level": 1,
+  "definition": "観察された事例をもとに、一般的な法則や未観察の事例について結論を導く推論。前提が真でも結論が偽である可能性が残る。",
+  "similar": [],
+  "opposite": ["dic_0001"],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0005", "res_0003"],
+  "related": [
+    {
+      "id": "dic_0006",
+      "kind": "background"
+    }
+  ]
+}

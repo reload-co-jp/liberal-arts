@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0004",
+  "slug": "philosophy",
+  "title": "哲学",
+  "description": "知識・存在・価値・論理などの根本的な前提を、論証によって問い直す学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "humanities",
+  "order": 4,
+  "overview": "哲学は、ふだん当然とされている前提（「知っている」とはどういうことか、「正しい」とは何か など）を明示し、論証によって吟味する。認識論・形而上学・倫理学・論理学・科学哲学などの部門をもつ。",
+  "related": []
+}

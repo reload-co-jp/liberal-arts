@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/exercises.schema.json",
+  "id": "exr_0006",
+  "slug": "explain-induction-with-metaphor",
+  "title": "帰納の限界を比喩で説明する",
+  "description": "帰納的推論の限界を、統計や哲学を学んだことのない人に伝わる比喩で説明する短文記述演習。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0001", "dsc_0004"],
+  "level": 3,
+  "abilities": ["explanation", "analogy"],
+  "measures": "application",
+  "purpose": "抽象的な概念を、相手に合わせた例や比喩に置き換えて説明できるかを確認する。",
+  "premises": [
+    "中学生に説明する場面を想定する。",
+    "200字程度。講義で使われた例（ハクチョウ・ニワトリ）以外の比喩を使うこと。"
+  ],
+  "gradingVersion": 1,
+  "task": {
+    "format": "short",
+    "fields": [],
+    "rubric": [
+      {
+        "criterion": "accuracy",
+        "description": "「前提が真でも結論が偽でありうる」という帰納の性質を外していない。",
+        "weight": 2
+      },
+      {
+        "criterion": "appropriateness",
+        "description": "中学生が日常で経験しうる場面を比喩に選んでいる。",
+        "weight": 1
+      },
+      {
+        "criterion": "originality",
+        "description": "講義の例をなぞらず、独自の比喩を用いている。",
+        "weight": 1
+      },
+      {
+        "criterion": "limitation",
+        "description": "比喩が当てはまらない点に一言触れている。",
+        "weight": 1
+      }
+    ],
+    "sampleAnswers": [
+      "毎朝7時15分に来るバスに1年間乗っていると、明日も7時15分に来ると思うよね。でも、時刻表が変わったり事故があったりすれば来ないかもしれない。これまで何百回同じだったとしても、それは『明日も同じ』の保証にはならない。経験から予想するのはとても役に立つけど、外れる可能性はいつも残っている。（ただしバスには時刻表という理由があるので、理由のない規則性よりは予想が当たりやすい点はこの比喩と違う。）",
+      "クラスで席替えのくじを10回引いて、10回とも窓側だった友だちがいても、次も窓側とは限らない。経験した回数が多くても、次の結果を約束するわけではない。"
+    ]
+  },
+  "resources": [],
+  "related": []
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/exercises.schema.json",
+  "id": "exr_0002",
+  "slug": "validity-and-truth",
+  "title": "妥当性と真偽を区別する",
+  "description": "推論の妥当性と、前提・結論の真偽との関係についての正誤問題。論理の飛躍を見抜くための基礎を確認する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0001"],
+  "level": 2,
+  "abilities": ["critical"],
+  "measures": "knowledge",
+  "purpose": "「推論が妥当であること」と「前提や結論が真であること」を混同していないかを確認する。",
+  "premises": [
+    "ここでの「妥当」は、前提がすべて真であれば結論も必ず真になる、という演繹的推論の性質を指す。"
+  ],
+  "gradingVersion": 1,
+  "task": {
+    "format": "truefalse",
+    "statements": [
+      {
+        "text": "結論が偽である推論は、妥当ではありえない。",
+        "answer": false,
+        "feedback": "誤り。前提に偽が含まれていれば、妥当な推論でも結論は偽になりうる（例：すべての魚は空を飛ぶ／マグロは魚である／ゆえにマグロは空を飛ぶ）。"
+      },
+      {
+        "text": "前提がすべて真で、結論が偽である妥当な推論は存在しない。",
+        "answer": true,
+        "feedback": "正しい。これがまさに妥当性の定義である。"
+      },
+      {
+        "text": "前提も結論もすべて真であれば、その推論は妥当である。",
+        "answer": false,
+        "feedback": "誤り。「雨が降れば道が濡れる／道が濡れている／ゆえに雨が降った」は、すべて真になる場合があっても妥当ではない（後件肯定の誤謬）。"
+      },
+      {
+        "text": "妥当な推論の結論が偽であるとき、前提の少なくとも一つは偽である。",
+        "answer": true,
+        "feedback": "正しい。前提がすべて真なら結論も真になるはずなので、結論が偽なら前提のどれかが偽である。"
+      }
+    ]
+  },
+  "resources": ["res_0005"],
+  "related": []
+}

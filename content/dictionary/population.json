@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0005",
+  "slug": "population",
+  "title": "母集団",
+  "description": "統計学における母集団とは、調査や推測の対象となる集団全体。標本との関係を具体例で解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ぼしゅうだん",
+  "english": "population",
+  "disciplines": ["dsc_0003"],
+  "level": 1,
+  "definition": "調査や推測によって性質を知りたいと考えている対象の全体。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": [],
+  "related": []
+}

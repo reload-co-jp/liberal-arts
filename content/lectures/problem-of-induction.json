@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0003",
+  "slug": "problem-of-induction",
+  "title": "帰納の問題：経験から学ぶことは正当化できるか",
+  "description": "ヒュームが提起した帰納の問題を、論理学・統計学・科学哲学の観点から検討し、ポパーらの主要な応答とその限界を比較する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0004", "dsc_0007", "dsc_0001"],
+  "level": 4,
+  "abilities": ["context", "critical", "abstraction"],
+  "objectives": [
+    "科学や日常の知識が依拠している前提を自覚するため。",
+    "一つの哲学的問題に対する複数の立場を比較・評価する練習をするため。"
+  ],
+  "outcomes": [
+    "帰納の問題を、自分の言葉で再構成できる。",
+    "帰納の問題に対する主要な応答を二つ以上挙げ、それぞれの弱点を指摘できる。",
+    "統計的推測が帰納の問題とどう関わるかを説明できる。"
+  ],
+  "prerequisites": ["lec_0001", "lec_0002"],
+  "terms": ["dic_0002"],
+  "exercises": ["exr_0004", "exr_0006"],
+  "resources": ["res_0001", "res_0002", "res_0003", "res_0004"],
+  "related": []
+}

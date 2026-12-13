@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0007",
+  "slug": "sampling-bias",
+  "title": "標本の偏り",
+  "description": "標本の偏り（サンプリング・バイアス）とは、標本が母集団を代表せず推測が系統的にずれること。原因と事例を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ひょうほんのかたより",
+  "english": "sampling bias",
+  "disciplines": ["dsc_0003"],
+  "level": 2,
+  "definition": "標本の選ばれ方や回答の集まり方のために、標本の性質が母集団の性質から系統的にずれること。標本を大きくしても解消しない。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0006", "res_0007"],
+  "related": [
+    {
+      "id": "dic_0004",
+      "kind": "background"
+    }
+  ]
+}
