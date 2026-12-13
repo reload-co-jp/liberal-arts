@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0042",
+  "slug": "principle-of-legality",
+  "title": "罪刑法定主義",
+  "description": "罪刑法定主義とは、何が犯罪となり、どのような刑罰が科されるかが、あらかじめ法律で定められていなければならないという原則。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "ざいけいほうていしゅぎ",
+  "english": "principle of legality",
+  "disciplines": ["dsc_0016"],
+  "level": 2,
+  "definition": "どのような行為が犯罪となり、それにどのような刑罰が科されるかは、行為の前に法律によって定められていなければならず、定めのない行為を処罰してはならないという刑法の原則。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": [],
+  "related": [
+    {
+      "id": "dic_0041",
+      "kind": "background"
+    }
+  ]
+}

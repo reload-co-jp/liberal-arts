@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0017",
+  "slug": "cultural-anthropology",
+  "title": "文化人類学",
+  "description": "世界のさまざまな社会の生活・慣習・価値観を、現地での長期の調査にもとづいて理解し比較する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "social",
+  "order": 16,
+  "overview": "文化人類学は、ある社会に長期間滞在して人々の生活に参加しながら観察する参与観察などのフィールドワークを通じて、親族・経済・宗教・儀礼などの文化を内側から理解しようとする。他の社会を理解する試みは、自分たちの社会の当たり前を問い直すことにもつながる。",
+  "related": [
+    {
+      "id": "dsc_0013",
+      "kind": "see-also"
+    },
+    {
+      "id": "dsc_0012",
+      "kind": "see-also",
+      "note": "言語と文化の関係を共通の関心とする"
+    }
+  ]
+}

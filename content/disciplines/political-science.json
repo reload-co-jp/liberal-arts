@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0015",
+  "slug": "political-science",
+  "title": "政治学",
+  "description": "権力・統治・意思決定の制度と、それをめぐる人々の行動を研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "social",
+  "order": 14,
+  "overview": "政治学は、集団としての決定がどのように行われ、正当化されるのかを研究する。選挙や議会などの制度の分析、政治行動の実証研究、国際関係、そして「よい統治とは何か」を問う政治哲学までを含む。",
+  "related": [
+    {
+      "id": "dsc_0016",
+      "kind": "see-also"
+    },
+    {
+      "id": "dsc_0011",
+      "kind": "see-also",
+      "note": "統治の正当性は政治哲学・倫理学の問い"
+    }
+  ]
+}

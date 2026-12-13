@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0040",
+  "slug": "mcphee-basin-and-range",
+  "kind": "book",
+  "source": "secondary",
+  "title": "Basin and Range",
+  "authors": ["John McPhee"],
+  "year": 1981,
+  "publisher": "Farrar, Straus and Giroux",
+  "note": "アメリカ西部の地質をめぐるノンフィクション。地質学的な時間の長さを表す「深い時間（deep time）」という表現を広めた。",
+  "status": "published"
+}

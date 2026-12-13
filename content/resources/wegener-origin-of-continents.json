@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0039",
+  "slug": "wegener-origin-of-continents",
+  "kind": "book",
+  "source": "primary",
+  "title": "Die Entstehung der Kontinente und Ozeane",
+  "authors": ["Alfred Wegener"],
+  "year": 1915,
+  "publisher": "Vieweg",
+  "translations": [
+    {
+      "title": "大陸と海洋の起源",
+      "translators": ["都城秋穂", "紫藤文子"],
+      "publisher": "岩波書店（岩波文庫）",
+      "year": 1981
+    }
+  ],
+  "note": "大陸移動説を体系的に論じた。邦訳は第4版（1929年）にもとづく。",
+  "status": "published"
+}

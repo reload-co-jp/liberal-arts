@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0033",
+  "slug": "hart-concept-of-law",
+  "kind": "book",
+  "source": "primary",
+  "title": "The Concept of Law",
+  "authors": ["H. L. A. Hart"],
+  "year": 1961,
+  "publisher": "Clarendon Press",
+  "translations": [
+    {
+      "title": "法の概念",
+      "translators": ["長谷部恭男"],
+      "publisher": "筑摩書房（ちくま学芸文庫）",
+      "year": 2014
+    }
+  ],
+  "note": "法を一次ルールと二次ルールの結合として分析した法哲学の古典。法の言葉の「開かれた構造」と解釈の余地を論じる。",
+  "status": "published"
+}

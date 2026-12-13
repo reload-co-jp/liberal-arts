@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0035",
+  "slug": "malinowski-argonauts",
+  "kind": "book",
+  "source": "primary",
+  "title": "Argonauts of the Western Pacific",
+  "authors": ["Bronisław Malinowski"],
+  "year": 1922,
+  "publisher": "George Routledge & Sons",
+  "translations": [
+    {
+      "title": "西太平洋の遠洋航海者",
+      "translators": ["増田義郎"],
+      "publisher": "講談社（講談社学術文庫）",
+      "year": 2010
+    }
+  ],
+  "note": "トロブリアンド諸島での長期の住み込み調査にもとづき、島々を結ぶ儀礼的な交換（クラ）を描いた。参与観察による民族誌の模範とされる。",
+  "status": "published"
+}

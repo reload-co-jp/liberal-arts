@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0047",
+  "slug": "conservation-of-mass",
+  "title": "質量保存の法則",
+  "description": "質量保存の法則とは、化学反応の前後で、反応に関わる物質の質量の総和が変わらないという法則。ラヴォアジエの実験と燃焼の理解を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "しつりょうほぞんのほうそく",
+  "english": "law of conservation of mass",
+  "disciplines": ["dsc_0018"],
+  "level": 1,
+  "definition": "化学反応の前と後で、反応に関わるすべての物質の質量の合計は変わらないという法則。18世紀後半、ラヴォアジエが密閉した容器を用いた精密な測定によって確立した。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0037"],
+  "related": [
+    {
+      "id": "dic_0048",
+      "kind": "background"
+    }
+  ]
+}

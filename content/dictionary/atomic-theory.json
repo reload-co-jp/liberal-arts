@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0048",
+  "slug": "atomic-theory",
+  "title": "原子論",
+  "description": "原子論とは、物質はそれ以上分割できない小さな粒子（原子）からできているという考え方。古代ギリシアの思想からドルトンの科学的原子論までを解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "げんしろん",
+  "english": "atomic theory",
+  "disciplines": ["dsc_0018", "dsc_0008"],
+  "level": 1,
+  "definition": "物質は、それ以上分割できない微小な粒子（原子）の組み合わせでできており、物質の性質や変化は原子の種類・数・配列によって説明できるという考え方。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": [],
+  "related": []
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0034",
+  "slug": "hart-1958-positivism",
+  "kind": "article",
+  "source": "primary",
+  "title": "Positivism and the Separation of Law and Morals",
+  "authors": ["H. L. A. Hart"],
+  "year": 1958,
+  "journal": "Harvard Law Review, 71(4), 593–629",
+  "doi": "10.2307/1338225",
+  "note": "「公園への乗り物の乗り入れを禁止する」というルールの例によって、法の言葉には明確な中心と不明確な周縁があることを論じた。",
+  "status": "published"
+}

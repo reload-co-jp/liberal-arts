@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0038",
+  "slug": "lyell-principles-of-geology",
+  "kind": "book",
+  "source": "primary",
+  "title": "Principles of Geology",
+  "authors": ["Charles Lyell"],
+  "year": 1830,
+  "publisher": "John Murray",
+  "note": "全3巻（1830〜1833年）。現在観察できる作用が長い時間をかけて地形を形づくったとする考え方（斉一説）を体系的に論じ、ダーウィンに影響を与えた。",
+  "status": "published"
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0039",
+  "slug": "voting-paradox",
+  "title": "投票のパラドックス",
+  "description": "投票のパラドックス（コンドルセのパラドックス）とは、各人の好みに矛盾がなくても、多数決で決めた集団の好みが循環してしまう現象。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "とうひょうのぱらどっくす",
+  "english": "voting paradox",
+  "disciplines": ["dsc_0015", "dsc_0002"],
+  "level": 2,
+  "definition": "三つ以上の選択肢について二つずつ多数決で比べると、個人の好みの順位はそれぞれ一貫していても、「AはBに勝ち、BはCに勝ち、CはAに勝つ」という循環が生じうること。18世紀にコンドルセが指摘した。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0032"],
+  "related": [
+    {
+      "id": "dic_0040",
+      "kind": "see-also"
+    }
+  ]
+}

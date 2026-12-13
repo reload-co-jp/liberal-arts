@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0017",
+  "slug": "rule-of-law-and-interpretation",
+  "title": "法の支配と法解釈：ルールはどのように適用されるか",
+  "description": "法はなぜ権力をしばるのか。法の言葉はどのように具体的な事案に当てはめられるのか。法の支配・罪刑法定主義・法解釈の考え方を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0016", "dsc_0001"],
+  "level": 2,
+  "abilities": ["critical", "abstraction", "context"],
+  "objectives": [
+    "ニュースで報じられる裁判や法改正の議論を、根拠を理解して読めるようになるため。",
+    "ルールを作る・解釈する・適用するという、法以外の場面でも使える考え方を身につけるため。"
+  ],
+  "outcomes": [
+    "法の支配と、単に法律に従うことの違いを説明できる。",
+    "罪刑法定主義の内容と、それが求められる理由を説明できる。",
+    "法の言葉の「中心」と「周縁」の区別を使って、解釈の分かれる事例を分析できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0041", "dic_0042", "dic_0043"],
+  "exercises": ["exr_0026"],
+  "resources": ["res_0034", "res_0033"],
+  "related": []
+}

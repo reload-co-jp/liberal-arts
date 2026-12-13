@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0037",
+  "slug": "lavoisier-traite-elementaire",
+  "kind": "book",
+  "source": "primary",
+  "title": "Traité élémentaire de chimie",
+  "authors": ["Antoine-Laurent Lavoisier"],
+  "year": 1789,
+  "publisher": "Cuchet",
+  "note": "燃焼を酸素との結合として説明し、反応の前後で物質の総量が変わらないことを前提に化学を体系化した教科書。新しい化学命名法も採用した。",
+  "status": "published"
+}

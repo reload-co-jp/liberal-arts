@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0040",
+  "slug": "arrows-impossibility-theorem",
+  "title": "アローの不可能性定理",
+  "description": "アローの不可能性定理とは、個人の選好を集団の選好にまとめる方法で、民主的と考えられる条件をすべて満たすものは存在しないという定理。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "あろーのふかのうせいていり",
+  "english": "Arrow's impossibility theorem",
+  "disciplines": ["dsc_0015", "dsc_0006", "dsc_0002"],
+  "level": 4,
+  "definition": "選択肢が三つ以上あるとき、個人の選好の順位を集団の順位にまとめる方法で、いくつかの民主的に望ましい条件をすべて同時に満たすものは存在しない、という定理。経済学者アローが1951年に証明した。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0032"],
+  "related": []
+}
