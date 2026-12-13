@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0010",
+  "slug": "exponential-growth",
+  "title": "指数関数的成長：倍々で増えるものの直観と落とし穴",
+  "description": "一定の倍率で増え続ける量は、私たちの直観を大きく裏切る。複利・感染症・人口・計算量を例に、指数関数的成長の性質と限界を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0002", "dsc_0009", "dsc_0006"],
+  "level": 2,
+  "abilities": ["abstraction", "analogy", "modeling"],
+  "objectives": [
+    "ニュースや金融商品などで目にする「〜％ずつ増える」という表現の意味を、正しく見積もれるようになるため。",
+    "分野の異なる現象に共通する数学的な構造を見いだす練習をするため。"
+  ],
+  "outcomes": [
+    "線形な成長と指数関数的な成長の違いを、例を挙げて説明できる。",
+    "72の法則を使って倍加時間を見積もれる。",
+    "指数関数的な成長がいつまでも続かない理由を説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0025"],
+  "exercises": ["exr_0015"],
+  "resources": ["res_0016"],
+  "related": [
+    {
+      "id": "lec_0009",
+      "kind": "application",
+      "note": "指数時間のアルゴリズム"
+    }
+  ]
+}

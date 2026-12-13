@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0009",
+  "slug": "algorithms-and-complexity",
+  "title": "アルゴリズムと計算量：速く解くとはどういうことか",
+  "description": "同じ問題でも解き方によって必要な手間が大きく変わる。探索と並べ替えを例に、アルゴリズムの効率を計算量で比べる考え方を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0010", "dsc_0002"],
+  "level": 2,
+  "abilities": ["abstraction", "modeling"],
+  "objectives": [
+    "コンピューターで問題を解くとき、何が速さを決めているのかを理解するため。",
+    "問題の構造を利用して、手間を大きく減らす発想を身につけるため。"
+  ],
+  "outcomes": [
+    "アルゴリズムの条件（明確さ・有限性・一般性）を説明できる。",
+    "線形探索と二分探索の手間の違いを、入力の大きさとの関係で説明できる。",
+    "計算量の増え方の違いが、大きな入力でどれほどの差になるかを見積もれる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0023", "dic_0024"],
+  "exercises": ["exr_0014"],
+  "resources": ["res_0018"],
+  "related": []
+}

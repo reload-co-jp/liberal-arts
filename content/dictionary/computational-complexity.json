@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0024",
+  "slug": "computational-complexity",
+  "title": "計算量",
+  "description": "計算量とは、アルゴリズムが問題を解くのに必要な手間（時間や記憶領域）を、入力の大きさに対してどう増えるかで表したもの。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "けいさんりょう",
+  "english": "computational complexity",
+  "disciplines": ["dsc_0010"],
+  "level": 2,
+  "definition": "アルゴリズムの実行に必要な計算の手間（時間計算量）や記憶領域（空間計算量）を、入力の大きさの関数として表したもの。特に入力が大きくなったときの増え方に注目する。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0018"],
+  "related": [
+    {
+      "id": "dic_0025",
+      "kind": "see-also",
+      "note": "指数時間のアルゴリズムが実用的でない理由"
+    }
+  ]
+}

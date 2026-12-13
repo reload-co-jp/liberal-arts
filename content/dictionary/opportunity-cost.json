@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0018",
+  "slug": "opportunity-cost",
+  "title": "機会費用",
+  "description": "機会費用とは、ある選択をしたために諦めた選択肢のうち、最も価値の高いものの価値。会計上の費用との違いと具体例を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "きかいひよう",
+  "english": "opportunity cost",
+  "disciplines": ["dsc_0006"],
+  "level": 1,
+  "definition": "ある選択をすることで諦めることになった他の選択肢のうち、最も価値の高いものから得られたはずの利益。実際に支払う金額だけでなく、使った時間や手放した機会も含めて費用を考える。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0017"],
+  "related": [
+    {
+      "id": "dic_0020",
+      "kind": "contrast"
+    }
+  ]
+}

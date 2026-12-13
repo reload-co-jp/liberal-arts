@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/topics.schema.json",
+  "id": "top_0003",
+  "slug": "selection-without-designer",
+  "title": "設計者のいない最適化：自然・市場・計算",
+  "description": "自然選択、市場競争、試行錯誤のアルゴリズムは、誰も全体を設計していないのに「うまくいく」ものを生み出す。三つの分野に共通する構造と違いを探る。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0009", "dsc_0006", "dsc_0010", "dsc_0007"],
+  "level": 4,
+  "abilities": ["analogy", "abstraction", "critical"],
+  "questions": [
+    "誰も全体を設計していないのに、目的にかなったものが生まれるのはなぜか。",
+    "変異・遺伝・選択という構造は、生物以外のどこに見いだせるか。",
+    "「選ばれて残った」ことは、「最もよい」ことを意味するのか。"
+  ],
+  "lectures": ["lec_0008", "lec_0007", "lec_0009", "lec_0011"],
+  "terms": ["dic_0021", "dic_0022", "dic_0019", "dic_0023"],
+  "exercises": ["exr_0016", "exr_0013"],
+  "resources": ["res_0015", "res_0020", "res_0017"],
+  "related": [
+    {
+      "id": "crs_0003",
+      "kind": "see-also"
+    },
+    {
+      "id": "top_0001",
+      "kind": "see-also",
+      "note": "「選ばれて残ったもの」から全体を推し量る難しさ"
+    }
+  ]
+}

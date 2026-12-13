@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0021",
+  "slug": "natural-selection",
+  "title": "自然選択",
+  "description": "自然選択（自然淘汰）とは、生存や繁殖に有利な遺伝的性質が世代を経て集団に広がるしくみ。成立条件と誤解されやすい点を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "しぜんせんたく",
+  "english": "natural selection",
+  "disciplines": ["dsc_0009"],
+  "level": 2,
+  "definition": "個体間に遺伝する変異があり、その変異によって生存や繁殖の成功に差があるとき、有利な変異をもつ個体の割合が世代を経て集団の中で増えていく過程。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0015", "res_0020"],
+  "related": [
+    {
+      "id": "dic_0022",
+      "kind": "see-also"
+    }
+  ]
+}

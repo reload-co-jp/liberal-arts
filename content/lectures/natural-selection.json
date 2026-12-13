@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0008",
+  "slug": "natural-selection",
+  "title": "自然選択：設計者なしに「設計」が生まれるしくみ",
+  "description": "生物の精巧なしくみが、目的をもった設計者なしにどのように生まれうるのか。自然選択の条件と誤解されやすい点を、具体例を通して学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0009"],
+  "level": 2,
+  "abilities": ["abstraction", "explanation", "analogy"],
+  "objectives": [
+    "生物の多様性と精巧さを説明する、生物学の中心的な理論を理解するため。",
+    "「目的があるように見える現象」を、目的を仮定せずに説明する考え方を身につけるため。"
+  ],
+  "outcomes": [
+    "自然選択が起こるための三つの条件を説明できる。",
+    "自然選択についてのよくある誤解を、正しい説明と対比して指摘できる。",
+    "自然選択と似た構造をもつ現象を他分野から挙げ、共通点と違いを説明できる。"
+  ],
+  "prerequisites": [],
+  "terms": ["dic_0021", "dic_0022"],
+  "exercises": ["exr_0013", "exr_0016"],
+  "resources": ["res_0015", "res_0016", "res_0020"],
+  "related": []
+}

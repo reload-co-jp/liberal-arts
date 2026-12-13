@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0017",
+  "slug": "mankiw-principles-of-economics",
+  "kind": "book",
+  "source": "secondary",
+  "title": "Principles of Economics",
+  "authors": ["N. Gregory Mankiw"],
+  "year": 1998,
+  "publisher": "Dryden Press",
+  "translations": [
+    {
+      "title": "マンキュー経済学",
+      "translators": [
+        "足立英之",
+        "石川城太",
+        "小川英治",
+        "地主敏樹",
+        "中馬宏之",
+        "柳川隆"
+      ],
+      "publisher": "東洋経済新報社"
+    }
+  ],
+  "note": "機会費用・インセンティブ・トレードオフなどの「経済学の十大原理」から始まる入門教科書。版を重ねている。",
+  "status": "published"
+}

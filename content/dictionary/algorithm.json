@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0023",
+  "slug": "algorithm",
+  "title": "アルゴリズム",
+  "description": "アルゴリズムとは、問題を解くための、有限で明確な手順。料理のレシピとの比較や、同じ問題を解く複数の手順の違いを解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "あるごりずむ",
+  "english": "algorithm",
+  "disciplines": ["dsc_0010", "dsc_0002"],
+  "level": 1,
+  "definition": "ある種類の問題を解くための、明確に定められた有限の手順。どの入力に対しても、各段階で何をすべきかがあいまいさなく決まっており、有限回の操作で終了する。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": [],
+  "resources": ["res_0018"],
+  "related": [
+    {
+      "id": "dic_0024",
+      "kind": "see-also"
+    }
+  ]
+}

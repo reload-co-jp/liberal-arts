@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0016",
+  "slug": "malthus-essay-on-population",
+  "kind": "book",
+  "source": "primary",
+  "title": "An Essay on the Principle of Population",
+  "authors": ["Thomas Robert Malthus"],
+  "year": 1798,
+  "publisher": "J. Johnson",
+  "translations": [
+    {
+      "title": "人口論",
+      "translators": ["斉藤悦則"],
+      "publisher": "光文社（光文社古典新訳文庫）",
+      "year": 2011
+    }
+  ],
+  "note": "人口は等比級数的に、食料は等差級数的にしか増えないという対比を論じた。初版は匿名で刊行された。",
+  "status": "published"
+}

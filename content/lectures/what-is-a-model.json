@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/lectures.schema.json",
+  "id": "lec_0011",
+  "slug": "what-is-a-model",
+  "title": "モデルとは何か：単純化によって理解する",
+  "description": "物理学・経済学・生物学などで使われるモデルは、なぜ現実を単純化するのか。理想化の役割、モデルの評価の仕方、モデルの限界を学ぶ講義。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "disciplines": ["dsc_0007", "dsc_0008", "dsc_0006"],
+  "level": 3,
+  "abilities": ["modeling", "abstraction", "critical"],
+  "objectives": [
+    "学問で使われるさまざまなモデルに共通する考え方を理解するため。",
+    "自分で現象をモデル化し、その限界を自覚して使えるようになるため。"
+  ],
+  "outcomes": [
+    "モデルが対象を単純化する理由を、目的との関係で説明できる。",
+    "具体的なモデルについて、前提・変数・制約を整理できる。",
+    "モデルの予測が外れたときに、何を疑うべきかを説明できる。"
+  ],
+  "prerequisites": ["lec_0007"],
+  "terms": ["dic_0026", "dic_0027"],
+  "exercises": ["exr_0016", "exr_0017"],
+  "resources": ["res_0019", "res_0017"],
+  "related": [
+    {
+      "id": "lec_0004",
+      "kind": "see-also",
+      "note": "因果の構造をモデルとして表す"
+    }
+  ]
+}

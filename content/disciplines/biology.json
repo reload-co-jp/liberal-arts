@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0009",
+  "slug": "biology",
+  "title": "生物学",
+  "description": "生命現象を、分子・細胞から個体・生態系・進化まで、さまざまな階層で研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "natural",
+  "order": 9,
+  "overview": "生物学は、生物の構造・機能・発生・遺伝・生態・進化を扱う。進化論は生物学のさまざまな領域を統合する理論的な枠組みであり、「なぜその生物はそのような性質をもつのか」という問いに、自然選択などのしくみによって答える。",
+  "related": [
+    {
+      "id": "dsc_0003",
+      "kind": "see-also",
+      "note": "集団遺伝学・生態学では統計的な考え方が欠かせない"
+    }
+  ]
+}

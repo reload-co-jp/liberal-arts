@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0026",
+  "slug": "scientific-model",
+  "title": "モデル",
+  "description": "科学におけるモデルとは、対象の重要な特徴だけを取り出して単純化した表現。模型・数式・シミュレーションなど、モデルの種類と使い方を解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "もでる",
+  "english": "model",
+  "disciplines": ["dsc_0007", "dsc_0008"],
+  "level": 2,
+  "definition": "理解・説明・予測のために、対象の一部の特徴を取り出し、それ以外を意図的に省いて単純化した表現。模型・図・数式・コンピューター上のシミュレーションなどの形をとる。",
+  "similar": [],
+  "opposite": [],
+  "broader": [],
+  "narrower": ["dic_0027"],
+  "resources": ["res_0019"],
+  "related": []
+}

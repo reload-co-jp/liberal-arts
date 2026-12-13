@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0020",
+  "slug": "dawkins-selfish-gene",
+  "kind": "book",
+  "source": "secondary",
+  "title": "The Selfish Gene",
+  "authors": ["Richard Dawkins"],
+  "year": 1976,
+  "publisher": "Oxford University Press",
+  "translations": [
+    {
+      "title": "利己的な遺伝子",
+      "translators": ["日高敏隆", "岸由二", "羽田節子", "垂水雄二"],
+      "publisher": "紀伊國屋書店"
+    }
+  ],
+  "note": "遺伝子の視点から自然選択を説明した一般向けの著作。文化の伝達単位として「ミーム」という語を提案した。",
+  "status": "published"
+}

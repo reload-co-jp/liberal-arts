@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/disciplines.schema.json",
+  "id": "dsc_0010",
+  "slug": "computer-science",
+  "title": "情報科学",
+  "description": "情報の表現・処理・伝達と、それを行う計算のしくみと限界を研究する学問分野。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "area": "information",
+  "order": 10,
+  "overview": "情報科学は、問題を解く手順（アルゴリズム）とその効率、データの表現、計算の理論的な限界などを扱う。数学・論理学を基盤とし、20世紀半ばの電子計算機の登場とともに独立した学問として発展した。",
+  "related": [
+    {
+      "id": "dsc_0001",
+      "kind": "background",
+      "note": "計算の理論は数理論理学から生まれた"
+    },
+    {
+      "id": "dsc_0002",
+      "kind": "background"
+    }
+  ]
+}

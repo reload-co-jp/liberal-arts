@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/dictionary.schema.json",
+  "id": "dic_0027",
+  "slug": "idealization",
+  "title": "理想化",
+  "description": "理想化とは、摩擦のない面や大きさのない点のように、現実にはありえない単純な条件を仮定して考えること。その役割と危うさを解説する。",
+  "status": "published",
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "history": [
+    {
+      "date": "2026-12-13",
+      "summary": "初版"
+    }
+  ],
+  "reading": "りそうか",
+  "english": "idealization",
+  "disciplines": ["dsc_0008", "dsc_0007"],
+  "level": 2,
+  "definition": "現実の対象には成り立たないことを承知のうえで、摩擦がない・大きさがない・情報が完全であるなどの単純な条件を仮定し、問題の本質的な構造を取り出すこと。",
+  "similar": [],
+  "opposite": [],
+  "broader": ["dic_0026"],
+  "narrower": [],
+  "resources": [],
+  "related": []
+}
