@@ -20,7 +20,7 @@ const s = css(
   & .la-mdx-block-label { display: block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; margin-bottom: 0.35rem; }
   & .la-mdx-note { background: var(--color-warn-soft); border-color: #d8b35c; }
   & .la-mdx-note .la-mdx-block-label { color: var(--color-warn); }
-  & .la-mdx-example { background: var(--color-surface); border-color: var(--color-cyan); box-shadow: var(--shadow-card); }
+  & .la-mdx-example { background: var(--color-surface); border-color: var(--color-grad-start); box-shadow: var(--shadow-card); }
   & .la-mdx-example .la-mdx-block-label { color: #2b7f9e; }
   & .la-mdx-check { background: var(--color-ok-soft); border-color: var(--color-ok); }
   & .la-mdx-check .la-mdx-block-label { color: var(--color-ok); }

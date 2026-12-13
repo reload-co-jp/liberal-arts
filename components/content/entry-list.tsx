@@ -24,7 +24,7 @@ const s = css(
     letter-spacing: 0.04em; color: var(--color-ink); text-decoration: none; }
   & .la-entry-list-title::after { content: ""; position: absolute; inset: 0; }
   & .la-entry-list-desc { font-size: 0.85rem; color: var(--color-muted); line-height: 1.75; }
-  & .la-entry-list-note { font-size: 0.82rem; color: var(--color-ink); border-left: 3px solid var(--color-pink); padding-left: 0.5rem; }
+  & .la-entry-list-note { font-size: 0.82rem; color: var(--color-ink); border-left: 3px solid var(--color-grad-end); padding-left: 0.5rem; }
   & .la-entry-list-more { justify-self: end; display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 0.25rem;
     font-size: 0.75rem; font-weight: 700; color: var(--color-accent); letter-spacing: 0.06em; }
   & .la-entry-list-more::after { content: "→"; display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem;
