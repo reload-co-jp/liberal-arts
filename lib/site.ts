@@ -10,6 +10,8 @@ export const site = {
     ""
   ),
   locale: "ja_JP",
+  /** Google Analytics 測定 ID。環境変数で上書き、空文字で無効化 */
+  gaMeasurementId: process.env.NEXT_PUBLIC_GA_ID ?? "G-381XVZ3LM5",
 } as const
 
 /** サイト内パス（先頭スラッシュあり）→ 絶対 URL */

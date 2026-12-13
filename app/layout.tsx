@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next"
 import type { ReactNode } from "react"
+import { GoogleAnalytics } from "@/components/analytics/google-analytics"
 import { GlobalStyle } from "@/components/layout/global-style"
 import { SiteFooter, SiteHeader } from "@/components/layout/site"
 import { site } from "@/lib/site"
@@ -25,6 +26,7 @@ const RootLayout = ({ children }: { children: ReactNode }) => (
       <SiteHeader />
       <main id="main">{children}</main>
       <SiteFooter />
+      <GoogleAnalytics />
     </body>
   </html>
 )
