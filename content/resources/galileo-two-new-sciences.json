@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/resources.schema.json",
+  "id": "res_0054",
+  "slug": "galileo-two-new-sciences",
+  "kind": "book",
+  "source": "primary",
+  "title": "Discorsi e dimostrazioni matematiche intorno a due nuove scienze",
+  "authors": ["Galileo Galilei"],
+  "year": 1638,
+  "publisher": "Elzevir",
+  "note": "『新科学対話』。斜面の実験と思考実験を通じて、落下運動が物体の重さによらないこと、等加速度運動の法則などを論じた力学の古典。",
+  "status": "published"
+}

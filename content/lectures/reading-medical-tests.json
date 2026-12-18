@@ -27,7 +27,7 @@
   ],
   "prerequisites": ["lec_0004"],
   "terms": ["dic_0059", "dic_0060", "dic_0061", "dic_0062"],
-  "exercises": ["exr_0034", "exr_0035"],
+  "exercises": ["exr_0034", "exr_0035", "exr_0040"],
   "resources": ["res_0048"],
   "related": []
 }
